@@ -1,17 +1,17 @@
 {
-"generated_at":"2026-12-05T19:14:45+00:00",
-"count":489,
-"in_stock":426,
-"new_today":10,
+"generated_at":"2026-12-06T19:16:31+00:00",
+"count":487,
+"in_stock":421,
+"new_today":0,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
 "count":98,
-"in_stock":94,
-"with_score":66,
+"in_stock":93,
+"with_score":63,
 "error":null,
-"seconds":13.7,
+"seconds":17.5,
 "scraped":486
 },
 "bodhileaf":{
@@ -28,10 +28,10 @@
 "name":"Coffee Bean Corral",
 "ships_from":"US",
 "count":60,
-"in_stock":44,
+"in_stock":41,
 "with_score":1,
 "error":null,
-"seconds":0.8,
+"seconds":1.0,
 "scraped":88
 },
 "captainscoffee":{
@@ -41,7 +41,7 @@
 "in_stock":53,
 "with_score":0,
 "error":null,
-"seconds":2.3,
+"seconds":2.7,
 "scraped":362
 },
 "thetaridge":{
@@ -51,7 +51,7 @@
 "in_stock":22,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.6,
 "scraped":28
 },
 "prodigal":{
@@ -71,17 +71,17 @@
 "in_stock":42,
 "with_score":0,
 "error":null,
-"seconds":0.6,
+"seconds":0.7,
 "scraped":45
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
-"count":53,
-"in_stock":41,
+"count":52,
+"in_stock":40,
 "with_score":0,
 "error":null,
-"seconds":4.1,
+"seconds":5.6,
 "scraped":670
 },
 "greenbeanery":{
@@ -91,17 +91,17 @@
 "in_stock":33,
 "with_score":13,
 "error":null,
-"seconds":4.1,
+"seconds":4.5,
 "scraped":36
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":77,
+"count":76,
 "in_stock":61,
 "with_score":0,
 "error":null,
-"seconds":37.0,
+"seconds":42.3,
 "scraped":148
 }
 },
