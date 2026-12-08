@@ -1,6 +1,6 @@
 {
-"generated_at":"2026-12-08T00:31:02+00:00",
-"count":477,
+"generated_at":"2026-12-08T22:23:41+00:00",
+"count":474,
 "coffees":[
 {
 "id":"bodhileaf:8874497835182",
@@ -29,7 +29,7 @@
 "title":"1 LB",
 "price":11.55,
 "grams":453.592,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":11.55,
 "size_class":"home",
@@ -56,7 +56,7 @@
 "variant_id":"47042297462958"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -68,14 +68,14 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
-"min_price_per_lb":10.16,
+"in_stock":true,
+"min_price_per_lb":11.55,
 "min_price":11.55,
 "size_classes":[
 "home",
 "box"
 ],
-"last_in_stock":"2026-11-28"
+"last_in_stock":"2026-12-08"
 },
 {
 "id":"bodhileaf:2537032581200",
@@ -129,7 +129,7 @@
 "variant_id":"21856810565712"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "castillo",
@@ -190,7 +190,7 @@
 "variant_id":"68443602583726"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -260,7 +260,7 @@
 "variant_id":"47045857181870"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Caturra",
@@ -336,7 +336,7 @@
 "variant_id":"43191438901422"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -414,7 +414,7 @@
 "variant_id":"48920465965230"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -491,7 +491,7 @@
 "variant_id":"40831979454638"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "catuai / red catuai",
@@ -563,7 +563,7 @@
 "variant_id":"49329799004334"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -639,7 +639,7 @@
 "variant_id":"49329837310126"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -716,7 +716,7 @@
 "variant_id":"45819603419310"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -789,7 +789,7 @@
 "variant_id":"39779152265390"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -862,7 +862,7 @@
 "variant_id":"46350769062062"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -939,7 +939,7 @@
 "variant_id":"37822505255086"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -957,83 +957,6 @@
 "box"
 ],
 "last_in_stock":"2026-12-08"
-},
-{
-"id":"bodhileaf:9239391142062",
-"supplier":"Bodhi Leaf",
-"supplier_key":"bodhileaf",
-"title":"Guatemala San Martin Organic - Green",
-"url":"https://www.bodhileafcoffee.com/products/guatemala-san-martin-organic-green",
-"image":"https://cdn.shopify.com/s/files/1/0731/1669/products/IMG_5639_1_600x.jpg",
-"country":"Guatemala",
-"region":"Central America",
-"subregion":"San martin, Jilotepeque",
-"producer":null,
-"varietals":[
-"Caturra",
-"Catuai"
-],
-"process":"Washed",
-"decaf":false,
-"score":null,
-"altitude":"1,000 - 1,600 MASL",
-"notes":"Almond, Graham Cracker, Stone Fruit",
-"description":"Country: Guatemala Region: San martin, Jilotepeque Varietal: Caturra, Catuai Process : Washed Altitude: 1,000 - 1,600 MASL, Cupping Notes: Almond, Graham Cracker, Stone Fruit Recommended Roast: City to Full City Good For: Auto Drip, Pour Over, Espresso Description: Asproguate was formed in 2014 when 100 producers came together to market their organic coffees under one name. The idea was simple — build stable…",
-"variants":[
-{
-"title":"1 LB",
-"price":9.56,
-"grams":453.592,
-"available":false,
-"lb":1.0,
-"price_per_lb":9.56,
-"size_class":"home",
-"variant_id":"49287206109358"
-},
-{
-"title":"5 LB",
-"price":45.41,
-"grams":2267.96,
-"available":false,
-"lb":5.0,
-"price_per_lb":9.08,
-"size_class":"home",
-"variant_id":"49287206142126"
-},
-{
-"title":"20 LB",
-"price":168.26,
-"grams":9071.84,
-"available":false,
-"lb":20.0,
-"price_per_lb":8.41,
-"size_class":"box",
-"variant_id":"49287206174894"
-}
-],
-"updated_at":"2026-12-07T16:31:16-08:00",
-"wholesale":false,
-"tags":[
-"good for any roast level",
-"Green Coffee",
-"Guatemala",
-"nutty",
-"organic",
-"Sweet",
-"traditional",
-"washed"
-],
-"first_seen":"2026-11-10",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":8.41,
-"min_price":9.56,
-"size_classes":[
-"home",
-"box"
-],
-"last_in_stock":"2026-12-03"
 },
 {
 "id":"bodhileaf:9207015669934",
@@ -1087,7 +1010,7 @@
 "variant_id":"48890267041966"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Experimental",
@@ -1161,7 +1084,7 @@
 "variant_id":"47890072305838"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Fruity",
@@ -1236,7 +1159,7 @@
 "variant_id":"67885812908206"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Bali",
@@ -1311,7 +1234,7 @@
 "variant_id":"67885853409454"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Bali",
@@ -1386,7 +1309,7 @@
 "variant_id":"21857179959376"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1460,7 +1383,7 @@
 "variant_id":"44091292156078"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "1",
@@ -1516,7 +1439,7 @@
 "variant_id":"47761031168174"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1535,6 +1458,82 @@
 "min_price":49.75,
 "size_classes":[
 "home"
+],
+"last_in_stock":"2026-12-08"
+},
+{
+"id":"bodhileaf:9239609639086",
+"supplier":"Bodhi Leaf",
+"supplier_key":"bodhileaf",
+"title":"Kenya Windrush Estate AB - Green",
+"url":"https://www.bodhileafcoffee.com/products/kenya-windrush-estate-ab-green-copy",
+"image":"https://cdn.shopify.com/s/files/1/0731/1669/files/kenya-5034_2be06ada-3ed9-4544-97dd-9988fe442dca_600x.jpg",
+"country":"Kenya",
+"region":"Africa",
+"subregion":"Kiambu, Central Kenya",
+"producer":null,
+"varietals":[
+"SL28",
+"SL34"
+],
+"process":"Washed",
+"decaf":false,
+"score":null,
+"altitude":"1,500 - 1,800 MASL",
+"notes":"Grapefruit, Honey, Black Currant",
+"description":"Country: Kenya Region: Kiambu, Central Kenya Varietal: SL28, SL34 Process : Washed Altitude: 1,500 - 1,800 MASL Cupping Notes: Grapefruit, Honey, Black Currant Recommended Roast: City to Full City Good For: Pour Over, Auto Drip, Espresso Description: Windrush Estate sits in Kiambu County, in the highlands just north of Nairobi on the southern slopes of the Aberdare Range. Kiambu is one of Kenya's oldest…",
+"variants":[
+{
+"title":"1 LB",
+"price":12.31,
+"grams":453.592,
+"available":true,
+"lb":1.0,
+"price_per_lb":12.31,
+"size_class":"home",
+"variant_id":"49287754711214"
+},
+{
+"title":"5 LB",
+"price":58.47,
+"grams":2267.96,
+"available":false,
+"lb":5.0,
+"price_per_lb":11.69,
+"size_class":"home",
+"variant_id":"49287754743982"
+},
+{
+"title":"20 LB",
+"price":216.66,
+"grams":9071.84,
+"available":false,
+"lb":20.0,
+"price_per_lb":10.83,
+"size_class":"box",
+"variant_id":"49287754776750"
+}
+],
+"updated_at":"2026-12-08T14:24:15-08:00",
+"wholesale":false,
+"tags":[
+"citrusy",
+"good for any roast level",
+"Green Coffee",
+"juicy",
+"Kenya",
+"traditional",
+"washed"
+],
+"first_seen":"2026-12-08",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":12.31,
+"min_price":12.31,
+"size_classes":[
+"home",
+"box"
 ],
 "last_in_stock":"2026-12-08"
 },
@@ -1572,7 +1571,7 @@
 "variant_id":"37880198889646"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1594,161 +1593,6 @@
 "home"
 ],
 "last_in_stock":"2026-12-08"
-},
-{
-"id":"bodhileaf:9219618013358",
-"supplier":"Bodhi Leaf",
-"supplier_key":"bodhileaf",
-"title":"Laos Gor Village Washed - Green",
-"url":"https://www.bodhileafcoffee.com/products/laos-gor-village-washed-green-copy",
-"image":"https://cdn.shopify.com/s/files/1/0731/1669/files/XamTaiWashed2_600x.jpg",
-"country":"Laos",
-"region":"Asia-Pacific",
-"subregion":"Houaphan Province",
-"producer":null,
-"varietals":[
-"Catimor",
-"Java"
-],
-"process":"Washed",
-"decaf":false,
-"score":null,
-"altitude":"1,000 MASL",
-"notes":"Almond, Black Tea, Floral, Lime",
-"description":"Country: Laos Region: Houaphan Province Varietal: Catimor, Java Process : Washed Altitude: 1,000 MASL Cupping Notes: Almond, Black Tea, Floral, Lime Recommended Roast: City to Full City Good For: Pour Over, Auto Drip, Espresso Description: Twenty families in Gor Village grew this lot, and until fairly recently none of them had a buyer. Coffee was planted around Xam Neua roughly two decades ago and produced almost…",
-"variants":[
-{
-"title":"1 LB",
-"price":11.24,
-"grams":453.592,
-"available":true,
-"lb":1.0,
-"price_per_lb":11.24,
-"size_class":"home",
-"variant_id":"48942123843758"
-},
-{
-"title":"5 LB",
-"price":53.39,
-"grams":2267.96,
-"available":true,
-"lb":5.0,
-"price_per_lb":10.68,
-"size_class":"home",
-"variant_id":"48942123876526"
-},
-{
-"title":"20 LB",
-"price":197.82,
-"grams":9071.84,
-"available":true,
-"lb":20.0,
-"price_per_lb":9.89,
-"size_class":"box",
-"variant_id":"48942123909294"
-}
-],
-"updated_at":"2026-12-07T16:31:16-08:00",
-"wholesale":false,
-"tags":[
-"citrusy",
-"good for light roast level",
-"Green Coffee",
-"Laos",
-"Tea-Like",
-"traditional",
-"washed"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":true,
-"min_price_per_lb":9.89,
-"min_price":11.24,
-"size_classes":[
-"home",
-"box"
-],
-"last_in_stock":"2026-12-08"
-},
-{
-"id":"bodhileaf:9219661398190",
-"supplier":"Bodhi Leaf",
-"supplier_key":"bodhileaf",
-"title":"Laos Nala Village Anaerobic - Green",
-"url":"https://www.bodhileafcoffee.com/products/laos-nala-village-anerobic-green",
-"image":"https://cdn.shopify.com/s/files/1/0731/1669/files/Yunicoffee_81_da786688-2229-4a54-873c-9775cfd88df9_600x.jpg",
-"country":"Laos",
-"region":"Asia-Pacific",
-"subregion":"Houaphan Province",
-"producer":null,
-"varietals":[
-"Catimor",
-"Java",
-"Yellow Caturra"
-],
-"process":"Anaerobic",
-"decaf":false,
-"score":null,
-"altitude":"800 - 1,200 MASL",
-"notes":"Strawberry Rhubarb, Nougat, Vanilla Wafer",
-"description":"Country: Laos Region: Houaphan Province Varietal: Catimor, Java, Yellow Caturra Process : Anaerobic Natural Altitude: 800 - 1,200 MASL Cupping Notes: Strawberry Rhubarb, Nougat, Vanilla Wafer Recommended Roast: City to Full City Good For: Pour Over, Auto Drip, Espresso Description: Nala Village Anaerobic comes from 110 families across two villages around Nala, in the Xamtai District of Houaphan. The story is the…",
-"variants":[
-{
-"title":"1 LB",
-"price":12.69,
-"grams":453.592,
-"available":false,
-"lb":1.0,
-"price_per_lb":12.69,
-"size_class":"home",
-"variant_id":"48942174404782"
-},
-{
-"title":"5 LB",
-"price":60.28,
-"grams":2267.96,
-"available":false,
-"lb":5.0,
-"price_per_lb":12.06,
-"size_class":"home",
-"variant_id":"48942174437550"
-},
-{
-"title":"20 LB",
-"price":223.34,
-"grams":9071.84,
-"available":false,
-"lb":20.0,
-"price_per_lb":11.17,
-"size_class":"box",
-"variant_id":"48942174470318"
-}
-],
-"updated_at":"2026-12-07T16:31:16-08:00",
-"wholesale":false,
-"tags":[
-"Experimental",
-"Fruity",
-"good for light roast level",
-"Green Coffee",
-"juicy",
-"Laos",
-"Natural",
-"Tea-Like",
-"traditional"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":11.17,
-"min_price":12.69,
-"size_classes":[
-"home",
-"box"
-],
-"last_in_stock":"2026-11-25"
 },
 {
 "id":"bodhileaf:6755302703278",
@@ -1803,7 +1647,7 @@
 "variant_id":"39868564799662"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "blendoff",
@@ -1880,7 +1724,7 @@
 "variant_id":"44242317246638"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "bourbon",
@@ -1951,7 +1795,7 @@
 "variant_id":"47341432438958"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Decaf",
@@ -2027,7 +1871,7 @@
 "variant_id":"68218000343214"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2101,7 +1945,7 @@
 "variant_id":"48890240434350"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2177,7 +2021,7 @@
 "variant_id":"48889760612526"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -2252,7 +2096,7 @@
 "variant_id":"48889741836462"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2273,80 +2117,6 @@
 "box"
 ],
 "last_in_stock":"2026-12-08"
-},
-{
-"id":"bodhileaf:9037256032430",
-"supplier":"Bodhi Leaf",
-"supplier_key":"bodhileaf",
-"title":"Papua New Guinea Virgin Mountain - Green",
-"url":"https://www.bodhileafcoffee.com/products/papua-new-guinea-virgin-mountian-grade-a-green",
-"image":"https://cdn.shopify.com/s/files/1/0731/1669/files/Screenshot2024-02-27at4.03.58PM_600x.jpg",
-"country":"Papua New Guinea",
-"region":"Asia-Pacific",
-"subregion":"Arona And Yonki Valley",
-"producer":null,
-"varietals":[
-"Blue Mountain"
-],
-"process":"Washed",
-"decaf":false,
-"score":null,
-"altitude":"1,850 - 1,900 MASL",
-"notes":"Tangerine, Honey, Oolong",
-"description":"Country: Papua New Guinea Region: Arona And Yonki Valley Varietal: Arusha, Blue Mountain Process : Washed Altitude: 1,850 - 1,900 MASL Cupping Notes: Tangerine, Honey, Oolong Recommended Roast: City to Full City Good For: Pour Over, Auto Drip, Espresso Description: Virgin Mountain coffee comes from the mountain ranges across the Tairora area, stretching into the Arona and Yonki valley and the Bilimoya area. Its…",
-"variants":[
-{
-"title":"1 LB",
-"price":10.16,
-"grams":453.592,
-"available":false,
-"lb":1.0,
-"price_per_lb":10.16,
-"size_class":"home",
-"variant_id":"47611798290606"
-},
-{
-"title":"5 LB",
-"price":48.26,
-"grams":2267.96,
-"available":false,
-"lb":5.0,
-"price_per_lb":9.65,
-"size_class":"home",
-"variant_id":"47611798323374"
-},
-{
-"title":"20 LB",
-"price":178.82,
-"grams":9071.84,
-"available":false,
-"lb":20.0,
-"price_per_lb":8.94,
-"size_class":"box",
-"variant_id":"47611798356142"
-}
-],
-"updated_at":"2026-12-07T16:31:16-08:00",
-"wholesale":false,
-"tags":[
-"good for any roast level",
-"Papua New Guinea",
-"Sweet",
-"tea like",
-"traditional",
-"washed"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":8.94,
-"min_price":10.16,
-"size_classes":[
-"home",
-"box"
-],
-"last_in_stock":"2026-11-25"
 },
 {
 "id":"bodhileaf:8964059365550",
@@ -2402,7 +2172,7 @@
 "variant_id":"47337682141358"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2475,7 +2245,7 @@
 "variant_id":"21393818386512"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -2546,7 +2316,7 @@
 "variant_id":"68218109755566"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2619,7 +2389,7 @@
 "variant_id":"47265994834094"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "AFRICASALE",
@@ -2694,7 +2464,7 @@
 "variant_id":"32065076396112"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "catimor",
@@ -2771,7 +2541,7 @@
 "variant_id":"45360863740078"
 }
 ],
-"updated_at":"2026-12-07T16:31:16-08:00",
+"updated_at":"2026-12-08T14:24:15-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -3575,7 +3345,7 @@
 "title":"1 lb",
 "price":9.24,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":9.24,
 "size_class":"home",
@@ -3600,7 +3370,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":9.24,
 "min_price":9.24,
 "size_classes":[
@@ -5691,7 +5461,7 @@
 "title":"1 lb",
 "price":6.99,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":6.99,
 "size_class":"home",
@@ -5716,7 +5486,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":6.99,
 "min_price":6.99,
 "size_classes":[
@@ -7142,7 +6912,7 @@
 "variant_id":"46123985240200"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7188,7 +6958,7 @@
 "variant_id":"46212319576200"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7234,7 +7004,7 @@
 "variant_id":"46212244144264"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7280,7 +7050,7 @@
 "variant_id":"46124009554056"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7326,7 +7096,7 @@
 "variant_id":"46519641637000"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-24",
@@ -7370,7 +7140,7 @@
 "variant_id":"50542245937288"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -7414,7 +7184,7 @@
 "variant_id":"46239974097032"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7460,7 +7230,7 @@
 "variant_id":"46123985961096"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7506,7 +7276,7 @@
 "variant_id":"46124003885192"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7554,7 +7324,7 @@
 "variant_id":"46124046123144"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7600,7 +7370,7 @@
 "variant_id":"46123987566728"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7646,7 +7416,7 @@
 "variant_id":"46239940083848"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7693,7 +7463,7 @@
 "variant_id":"46124021088392"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7739,7 +7509,7 @@
 "variant_id":"46123985338504"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7787,7 +7557,7 @@
 "variant_id":"46426430570632"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-27",
@@ -7831,7 +7601,7 @@
 "variant_id":"46123985404040"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7878,7 +7648,7 @@
 "variant_id":"45909046657160"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7924,7 +7694,7 @@
 "variant_id":"46123985666184"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -7972,7 +7742,7 @@
 "variant_id":"45909046591624"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8020,7 +7790,7 @@
 "variant_id":"46212243554440"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8066,7 +7836,7 @@
 "variant_id":"46519801118856"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -8110,7 +7880,7 @@
 "variant_id":"46539050942600"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -8156,7 +7926,7 @@
 "variant_id":"68055929782408"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-27",
@@ -8200,7 +7970,7 @@
 "variant_id":"46124026953864"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8246,7 +8016,7 @@
 "variant_id":"46212240703624"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8294,7 +8064,7 @@
 "variant_id":"46123985830024"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8340,7 +8110,7 @@
 "variant_id":"46471328170120"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -8384,7 +8154,7 @@
 "variant_id":"45909056454792"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8430,7 +8200,7 @@
 "variant_id":"46123987402888"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8479,7 +8249,7 @@
 "variant_id":"46123987337352"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8525,7 +8295,7 @@
 "variant_id":"46123987304584"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8577,7 +8347,7 @@
 "variant_id":"46124004114568"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8623,7 +8393,7 @@
 "variant_id":"46124009980040"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8669,7 +8439,7 @@
 "variant_id":"46123995299976"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8715,7 +8485,7 @@
 "variant_id":"68029297721480"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8761,7 +8531,7 @@
 "variant_id":"46212242342024"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8807,7 +8577,7 @@
 "variant_id":"46212243095688"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8853,7 +8623,7 @@
 "variant_id":"46212241490056"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8899,7 +8669,7 @@
 "variant_id":"46124015550600"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8945,7 +8715,7 @@
 "variant_id":"45909021884552"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -8991,7 +8761,7 @@
 "variant_id":"46124034326664"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9037,7 +8807,7 @@
 "variant_id":"46123987697800"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9083,7 +8853,7 @@
 "variant_id":"46123987730568"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9129,7 +8899,7 @@
 "variant_id":"46124026724488"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9177,7 +8947,7 @@
 "variant_id":"46124047958152"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9226,7 +8996,7 @@
 "variant_id":"46124034654344"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9272,7 +9042,7 @@
 "variant_id":"45909041512584"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9318,7 +9088,7 @@
 "variant_id":"46123992416392"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9365,7 +9135,7 @@
 "variant_id":"46456657838216"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -9409,7 +9179,7 @@
 "variant_id":"46124015681672"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9456,7 +9226,7 @@
 "variant_id":"46123987894408"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9502,7 +9272,7 @@
 "variant_id":"46222048624776"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS"
@@ -9548,7 +9318,7 @@
 "variant_id":"46124048318600"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9596,7 +9366,7 @@
 "variant_id":"46123988189320"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9649,7 +9419,7 @@
 "variant_id":"46123988287624"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9698,7 +9468,7 @@
 "variant_id":"67584661487752"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -9742,7 +9512,7 @@
 "variant_id":"46123991892104"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9791,7 +9561,7 @@
 "variant_id":"46124034621576"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9840,7 +9610,7 @@
 "variant_id":"46124048285832"
 }
 ],
-"updated_at":"2026-12-07T18:31:16-06:00",
+"updated_at":"2026-12-08T16:24:16-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9962,7 +9732,7 @@
 "variant_id":"7603523971"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10089,7 +9859,7 @@
 "variant_id":"42956613254"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Brazilian coffee",
@@ -10213,7 +9983,7 @@
 "variant_id":"8729527363"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10338,7 +10108,7 @@
 "variant_id":"42863955509328"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -10462,7 +10232,7 @@
 "variant_id":"4792332867"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10588,7 +10358,7 @@
 "variant_id":"32733184589904"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10715,7 +10485,7 @@
 "variant_id":"43046563840080"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10841,7 +10611,7 @@
 "variant_id":"42535544815696"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10968,7 +10738,7 @@
 "variant_id":"4786564995"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -11096,7 +10866,7 @@
 "variant_id":"12892303687760"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11177,7 +10947,7 @@
 "title":"5 lb",
 "price":65.25,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":13.05,
 "size_class":"home",
@@ -11187,7 +10957,7 @@
 "title":"10 lb",
 "price":104.4,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":10.44,
 "size_class":"box",
@@ -11197,7 +10967,7 @@
 "title":"20 lb",
 "price":195.75,
 "grams":9071.84,
-"available":true,
+"available":false,
 "lb":20.0,
 "price_per_lb":9.79,
 "size_class":"box",
@@ -11207,7 +10977,7 @@
 "title":"30 lb",
 "price":287.1,
 "grams":13607.76,
-"available":true,
+"available":false,
 "lb":30.0,
 "price_per_lb":9.57,
 "size_class":"box",
@@ -11217,14 +10987,14 @@
 "title":"50 lb",
 "price":469.8,
 "grams":22679.6,
-"available":true,
+"available":false,
 "lb":50.0,
 "price_per_lb":9.4,
 "size_class":"box",
 "variant_id":"4801085507"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -11239,7 +11009,7 @@
 "enriched":false,
 "currency":"CAD",
 "in_stock":true,
-"min_price_per_lb":9.4,
+"min_price_per_lb":14.36,
 "min_price":8.61,
 "size_classes":[
 "sample",
@@ -11350,7 +11120,7 @@
 "variant_id":"32183887265872"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11474,7 +11244,7 @@
 "variant_id":"32710577193040"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11601,7 +11371,7 @@
 "variant_id":"4786325059"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11728,7 +11498,7 @@
 "variant_id":"4788776515"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11854,7 +11624,7 @@
 "variant_id":"4798528515"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11908,7 +11678,7 @@
 "variant_id":"28534570385488"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12028,7 +11798,7 @@
 "variant_id":"590123466758"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -12152,7 +11922,7 @@
 "variant_id":"4798561539"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12273,7 +12043,7 @@
 "variant_id":"12417204102"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12324,7 +12094,7 @@
 "variant_id":"39577240109136"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12448,7 +12218,7 @@
 "variant_id":"4786359939"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -12570,7 +12340,7 @@
 "variant_id":"40843988294"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -12695,7 +12465,7 @@
 "variant_id":"4793282563"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12817,7 +12587,7 @@
 "variant_id":"4787787267"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12943,7 +12713,7 @@
 "variant_id":"4801086659"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -13069,7 +12839,7 @@
 "variant_id":"4801099779"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13197,7 +12967,7 @@
 "variant_id":"4786445571"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13320,7 +13090,7 @@
 "variant_id":"44802513926"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Fair Trade green beans",
@@ -13446,7 +13216,7 @@
 "variant_id":"32583568097360"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13574,7 +13344,7 @@
 "variant_id":"4798563587"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13699,7 +13469,7 @@
 "variant_id":"4799302211"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13824,7 +13594,7 @@
 "variant_id":"4801074307"
 }
 ],
-"updated_at":"2026-12-07T19:31:25-05:00",
+"updated_at":"2026-12-08T17:24:27-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -13906,7 +13676,7 @@
 "variant_id":"43044878909578"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Brazil",
@@ -13990,7 +13760,7 @@
 "variant_id":"49942541566090"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -14071,7 +13841,7 @@
 "variant_id":"43044881498250"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -14087,6 +13857,88 @@
 "in_stock":true,
 "min_price_per_lb":7.98,
 "min_price":5.0,
+"size_classes":[
+"sample",
+"home",
+"box"
+],
+"last_in_stock":"2026-12-08"
+},
+{
+"id":"hacea:9248378093706",
+"supplier":"Hacea Coffee Source",
+"supplier_key":"hacea",
+"title":"Colombia Risaralda Pereira Finca Milán Tangerine Orange Co-Ferment",
+"url":"https://haceacoffee.com/products/colombia-risaralda-pereira-finca-milan-tangerine-orange-co-ferment",
+"image":"https://cdn.shopify.com/s/files/1/0364/3772/1226/files/HA-26126-05-Infographic-Colombia-1330x1000_600x.jpg",
+"country":"Colombia",
+"region":"South America",
+"subregion":null,
+"producer":null,
+"varietals":[],
+"process":"Experimental",
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":null,
+"description":"Add to your account View on Aillio roast.world Contact us for pricing on full bags.",
+"variants":[
+{
+"title":"500 gram ($15.14 / lb)",
+"price":16.67,
+"grams":500.0,
+"available":true,
+"lb":1.102,
+"price_per_lb":15.13,
+"size_class":"home",
+"variant_id":"49942449913994"
+},
+{
+"title":"2 kg ($14.89 / lb)",
+"price":65.59,
+"grams":2000.0,
+"available":true,
+"lb":4.409,
+"price_per_lb":14.88,
+"size_class":"home",
+"variant_id":"49942449946762"
+},
+{
+"title":"24 kg ($12.84 / lb)",
+"price":678.76,
+"grams":24000.0,
+"available":true,
+"lb":53.0,
+"price_per_lb":12.81,
+"size_class":"box",
+"variant_id":"49942449979530"
+},
+{
+"title":"100 gram sample",
+"price":10.0,
+"grams":100.0,
+"available":false,
+"lb":0.22,
+"price_per_lb":45.45,
+"size_class":"sample",
+"variant_id":"49942450012298"
+}
+],
+"updated_at":"2026-12-08T14:24:22-08:00",
+"wholesale":false,
+"tags":[
+"Co-fermentation",
+"Colombia",
+"Experimental",
+"Green Coffee",
+"Innovative"
+],
+"first_seen":"2026-12-08",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":12.81,
+"min_price":16.67,
 "size_classes":[
 "sample",
 "home",
@@ -14154,7 +14006,7 @@
 "variant_id":"49811655557258"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -14237,7 +14089,7 @@
 "variant_id":"50525245210762"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -14321,7 +14173,7 @@
 "variant_id":"49416014102666"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -14407,7 +14259,7 @@
 "variant_id":"49416377041034"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -14493,7 +14345,7 @@
 "variant_id":"49629706158218"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14577,7 +14429,7 @@
 "variant_id":"50329331597450"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14661,7 +14513,7 @@
 "variant_id":"49858535293066"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14755,7 +14607,7 @@
 "variant_id":"50472392229002"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14850,7 +14702,7 @@
 "variant_id":"50510317682826"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14933,7 +14785,7 @@
 "variant_id":"50458653950090"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15016,7 +14868,7 @@
 "variant_id":"72409734185098"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15098,7 +14950,7 @@
 "variant_id":"50182506152074"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15180,7 +15032,7 @@
 "variant_id":"50574155382922"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15262,7 +15114,7 @@
 "variant_id":"50573726220426"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15344,7 +15196,7 @@
 "variant_id":"47002488176778"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15427,7 +15279,7 @@
 "variant_id":"47657777463434"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -15508,7 +15360,7 @@
 "variant_id":"47657764814986"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -15589,7 +15441,7 @@
 "variant_id":"50380748718218"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15672,7 +15524,7 @@
 "variant_id":"50510210957450"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15763,7 +15615,7 @@
 "variant_id":"47053764329610"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -15845,7 +15697,7 @@
 "variant_id":"50456815861898"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15926,7 +15778,7 @@
 "variant_id":"50688755237002"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16008,7 +15860,7 @@
 "variant_id":"50176974192778"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16090,7 +15942,7 @@
 "variant_id":"50089681682570"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16175,7 +16027,7 @@
 "variant_id":"47707678605450"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "gesha",
@@ -16259,7 +16111,7 @@
 "variant_id":"47707670839434"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16341,7 +16193,7 @@
 "variant_id":"47707462697098"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16423,7 +16275,7 @@
 "variant_id":"47168374866058"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16507,7 +16359,7 @@
 "variant_id":"47175672365194"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16590,7 +16442,7 @@
 "variant_id":"50758560022666"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16672,7 +16524,7 @@
 "variant_id":"50757564760202"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16754,7 +16606,7 @@
 "variant_id":"50255487238282"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16836,7 +16688,7 @@
 "variant_id":"50255489663114"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16919,7 +16771,7 @@
 "variant_id":"50056016232586"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -17004,7 +16856,7 @@
 "variant_id":"48086001418378"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -17086,7 +16938,7 @@
 "variant_id":"49698430582922"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -17171,7 +17023,7 @@
 "variant_id":"49858310733962"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -17257,7 +17109,7 @@
 "variant_id":"47004679405706"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -17339,7 +17191,7 @@
 "variant_id":"47133899915402"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -17422,7 +17274,7 @@
 "variant_id":"49494144614538"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -17502,7 +17354,7 @@
 "variant_id":"49446690848906"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -17582,7 +17434,7 @@
 "variant_id":"49468274278538"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -17662,7 +17514,7 @@
 "variant_id":"49449436348554"
 }
 ],
-"updated_at":"2026-12-07T16:31:20-08:00",
+"updated_at":"2026-12-08T14:24:22-08:00",
 "wholesale":false,
 "tags":[
 "Decaf",
@@ -17714,7 +17566,7 @@
 "variant_id":"19630885830744"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17760,7 +17612,7 @@
 "variant_id":"19894490005592"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17806,7 +17658,7 @@
 "variant_id":"48965077434655"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -17844,16 +17696,16 @@
 "variants":[
 {
 "title":"1 lb",
-"price":5.46,
+"price":5.86,
 "grams":454.0,
-"available":false,
+"available":true,
 "lb":1.0,
-"price_per_lb":5.46,
+"price_per_lb":5.86,
 "size_class":"home",
 "variant_id":"19630886387800"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17861,13 +17713,13 @@
 "first_seen":"2026-12-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
-"min_price_per_lb":5.46,
-"min_price":5.46,
+"in_stock":true,
+"min_price_per_lb":5.86,
+"min_price":5.86,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-08"
 },
 {
 "id":"happymug:1956909219928",
@@ -17899,7 +17751,7 @@
 "variant_id":"19630886781016"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -17937,16 +17789,16 @@
 "variants":[
 {
 "title":"1 lb",
-"price":5.86,
+"price":6.42,
 "grams":454.0,
 "available":true,
 "lb":1.0,
-"price_per_lb":5.86,
+"price_per_lb":6.42,
 "size_class":"home",
 "variant_id":"19630898643032"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17955,8 +17807,8 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":5.86,
-"min_price":5.86,
+"min_price_per_lb":6.42,
+"min_price":6.42,
 "size_classes":[
 "home"
 ],
@@ -17992,7 +17844,7 @@
 "variant_id":"32692754874456"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18039,7 +17891,7 @@
 "variant_id":"49100840698143"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18085,7 +17937,7 @@
 "variant_id":"19630891597912"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18131,7 +17983,7 @@
 "variant_id":"33673258958936"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:25-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18177,7 +18029,7 @@
 "variant_id":"19630899495000"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18223,7 +18075,7 @@
 "variant_id":"19630885109848"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18271,7 +18123,7 @@
 "variant_id":"51480491622687"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18317,7 +18169,7 @@
 "variant_id":"19630901100632"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18363,7 +18215,7 @@
 "variant_id":"20126909694040"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -18410,7 +18262,7 @@
 "variant_id":"19630885994584"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -18457,7 +18309,7 @@
 "variant_id":"19630895595608"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18503,7 +18355,7 @@
 "variant_id":"19630891696216"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -18552,7 +18404,7 @@
 "variant_id":"19630896906328"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18602,7 +18454,7 @@
 "variant_id":"52924652945695"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18650,7 +18502,7 @@
 "variant_id":"20130299052120"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18698,7 +18550,7 @@
 "variant_id":"19630893465688"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18746,7 +18598,7 @@
 "variant_id":"33119856918616"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18794,7 +18646,7 @@
 "variant_id":"19630892843096"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18840,7 +18692,7 @@
 "variant_id":"29915682406488"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18887,7 +18739,7 @@
 "variant_id":"44461843087647"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18933,7 +18785,7 @@
 "variant_id":"20072324005976"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18979,7 +18831,7 @@
 "variant_id":"19630900052056"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19025,7 +18877,7 @@
 "variant_id":"53073436705055"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19073,7 +18925,7 @@
 "variant_id":"39991137402968"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19119,7 +18971,7 @@
 "variant_id":"19630886649944"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19165,7 +19017,7 @@
 "variant_id":"50753219723551"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19211,7 +19063,7 @@
 "variant_id":"19630886682712"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19258,7 +19110,7 @@
 "variant_id":"40073088204888"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19304,7 +19156,7 @@
 "variant_id":"49993586540831"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19351,7 +19203,7 @@
 "variant_id":"52808005910815"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19400,7 +19252,7 @@
 "variant_id":"33287575994456"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:25-05:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -19447,7 +19299,7 @@
 "variant_id":"52556275187999"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19493,7 +19345,7 @@
 "variant_id":"52838999556383"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19539,7 +19391,7 @@
 "variant_id":"19630891925592"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19587,7 +19439,7 @@
 "variant_id":"51823882010911"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19633,7 +19485,7 @@
 "variant_id":"31857227104344"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19679,7 +19531,7 @@
 "variant_id":"19894452093016"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19725,7 +19577,7 @@
 "variant_id":"48721411375391"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19771,7 +19623,7 @@
 "variant_id":"53169520935199"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19818,7 +19670,7 @@
 "variant_id":"19630895693912"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19866,7 +19718,7 @@
 "variant_id":"19630885929048"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -19913,7 +19765,7 @@
 "variant_id":"50818373091615"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19960,7 +19812,7 @@
 "variant_id":"19894348611672"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -20008,7 +19860,7 @@
 "variant_id":"19630900412504"
 }
 ],
-"updated_at":"2026-12-07T19:31:22-05:00",
+"updated_at":"2026-12-08T17:24:24-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -20056,7 +19908,7 @@
 "variant_id":"47835100021023"
 }
 ],
-"updated_at":"2026-12-07T19:31:21-05:00",
+"updated_at":"2026-12-08T17:24:23-05:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -20112,7 +19964,7 @@
 "variant_id":"50972249260271"
 }
 ],
-"updated_at":"2026-12-07T17:31:20-07:00",
+"updated_at":"2026-12-08T15:24:21-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20181,7 +20033,7 @@
 "variant_id":"49569965474031"
 }
 ],
-"updated_at":"2026-12-07T17:31:20-07:00",
+"updated_at":"2026-12-08T15:24:21-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20230,7 +20082,7 @@
 "variant_id":"51496790032623"
 }
 ],
-"updated_at":"2026-12-07T17:31:20-07:00",
+"updated_at":"2026-12-08T15:24:21-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20298,7 +20150,7 @@
 "variant_id":"50777050448111"
 }
 ],
-"updated_at":"2026-12-07T17:31:20-07:00",
+"updated_at":"2026-12-08T15:24:21-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20324,12 +20176,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/rwanda-sweet-marias-coffee-migoti-station-9_e3b14296-5fab-48ea-8bf4-cfb8fecb42b7_600x.jpg",
 "country":"Burundi",
 "region":"Africa",
-"subregion":null,
+"subregion":"Masenga Hill",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":89.2,
 "altitude":null,
 "notes":null,
 "description":"The profile is on the delicate and bright side for Burundi, with elegant acidity that weaves through complex raw sugar sweetness. Top notes hint at cinnamon stick, rose hips tea, and lemon. Excellent pour-over. City to City+.",
@@ -20338,7 +20192,7 @@
 "title":"1 LB",
 "price":9.05,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":9.05,
 "size_class":"home",
@@ -20348,7 +20202,7 @@
 "title":"2 LB",
 "price":17.8,
 "grams":907.184,
-"available":true,
+"available":false,
 "lb":2.0,
 "price_per_lb":8.9,
 "size_class":"home",
@@ -20358,14 +20212,14 @@
 "title":"5 LB",
 "price":43.0,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":8.6,
 "size_class":"home",
 "variant_id":"46423518838934"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -20373,7 +20227,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":8.6,
 "min_price":9.05,
 "size_classes":[
@@ -20463,7 +20317,7 @@
 "variant_id":"67724931465366"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20562,7 +20416,7 @@
 "variant_id":"67703370875030"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20588,12 +20442,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/burundi-sweet-marias-migoti-murambi-4_600x.jpg",
 "country":"Burundi",
 "region":"Africa",
-"subregion":null,
+"subregion":"Colline Murambi, Mutambu, Bujumbura",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":88.7,
 "altitude":null,
 "notes":null,
 "description":"Syrupy bodied coffee with clean, bright flavors that are sweet from start to finish. Cane sugar and honey sweetness, hints of English Breakfast tea, orange essence, mouth-cleansing acidity. The complete package! City to Full City.",
@@ -20669,7 +20525,7 @@
 "variant_id":"46423110680726"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20696,12 +20552,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/rwanda-sweet-marias-coffee-migoti-station-1_600x.jpg",
 "country":"Burundi",
 "region":"Africa",
-"subregion":null,
+"subregion":"Migoti Hill, Mutambu",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":88.4,
 "altitude":null,
 "notes":null,
 "description":"Excellent light roast brew, elegant, bright, with prevalent sweetness, and top note highlights of cherry, raw sugar, spice tea, rose hips, and a twist of lemon. Dark roasts are best for espresso. City to Full City. Good for espresso.",
@@ -20777,7 +20635,7 @@
 "variant_id":"46423116087446"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20847,7 +20705,7 @@
 "variant_id":"67693828997270"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM holiday gifting",
@@ -20949,7 +20807,7 @@
 "variant_id":"67688144142486"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21030,7 +20888,7 @@
 "variant_id":"67678680252566"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -21123,14 +20981,14 @@
 "title":"50 LB",
 "price":370.0,
 "grams":22679.6,
-"available":true,
+"available":false,
 "lb":50.0,
 "price_per_lb":7.4,
 "size_class":"box",
 "variant_id":"67682183086230"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -21140,7 +20998,7 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":7.4,
+"min_price_per_lb":8.3,
 "min_price":9.35,
 "size_classes":[
 "home",
@@ -21212,7 +21070,7 @@
 "variant_id":"46545132126358"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -21261,7 +21119,7 @@
 "variant_id":"67682131509398"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21359,7 +21217,7 @@
 "variant_id":"67666054906006"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21438,7 +21296,7 @@
 "variant_id":"67682102739094"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -21545,7 +21403,7 @@
 "variant_id":"67633121820822"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21572,12 +21430,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-costa-rica-beneficio-los-angeles-1_600x.jpg",
 "country":"Costa Rica",
 "region":"Central America",
-"subregion":null,
+"subregion":"Santa Maria de Dota, Tarrazu",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Caturra"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":87.6,
 "altitude":null,
 "notes":null,
 "description":"The cup intensity comes off a bit like honey process coffee, moderately fruited, round body and rustic-sweetness underneath. Notes of dark corn syrup, dried peach, fig bar, apricot tea, raw nut and carob. City to Full City.",
@@ -21653,7 +21513,7 @@
 "variant_id":"46565090295958"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21680,12 +21540,15 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-costa-rica-coffee-la-casona-1_600x.jpg",
 "country":"Costa Rica",
 "region":"Central America",
-"subregion":null,
+"subregion":"San Marcos, Tarrazu",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Caturra",
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":87.2,
 "altitude":null,
 "notes":null,
 "description":"Brightly sweet Costa Rica profile, mouth cleansing flavors, molasses, honey graham, barley tea, apple-like acidity, lighter body, nuanced finishing notes of lemon rind and tannic tea. City to Full City.",
@@ -21761,7 +21624,7 @@
 "variant_id":"46548219854998"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21872,7 +21735,7 @@
 "variant_id":"67665923211414"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21980,7 +21843,7 @@
 "variant_id":"67724937920662"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22080,7 +21943,7 @@
 "variant_id":"67688145223830"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22179,7 +22042,7 @@
 "variant_id":"67698515640470"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -22279,7 +22142,7 @@
 "variant_id":"67682207334550"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22305,12 +22168,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-ethiopia-wete-ambela-banko-gotiti-1_1_1_600x.jpg",
 "country":"Ethiopia",
 "region":"Africa",
-"subregion":null,
+"subregion":"Goro Bedessa, Guji Zone",
 "producer":null,
-"varietals":[],
+"varietals":[
+"Heirloom"
+],
 "process":"Natural",
 "decaf":false,
-"score":null,
+"score":92.0,
 "altitude":null,
 "notes":null,
 "description":"Pairs dry process flavors of expressive fruits and rustic sweetness with the kind of bright acidity and aromatic highlights of a washed coffee . Boysenberry, dried apricot, potpourri, citrus, chocolate-covered fruit. City to Full City.",
@@ -22359,7 +22224,7 @@
 "title":"20 LB",
 "price":176.0,
 "grams":9071.84,
-"available":true,
+"available":false,
 "lb":20.0,
 "price_per_lb":8.8,
 "size_class":"box",
@@ -22386,7 +22251,7 @@
 "variant_id":"50520125833366"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -22396,7 +22261,7 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":8.8,
+"min_price_per_lb":9.1,
 "min_price":9.85,
 "size_classes":[
 "home",
@@ -22497,7 +22362,7 @@
 "variant_id":"67651797713046"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -22608,7 +22473,7 @@
 "variant_id":"67633059987606"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22635,12 +22500,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-ethiopia-kata-muduga-agaro-duromina-13_600x.jpg",
 "country":"Ethiopia",
 "region":"Africa",
-"subregion":null,
+"subregion":"Kedamesa, Duromina, Goma, Jimma",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Heirloom"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":91.7,
 "altitude":null,
 "notes":null,
 "description":"Syrupy honey sweetness is brightly accented by aromatic fruits and vibrant citrus notes. Accents of juicy stone fruits, ripe strawberry, mango, lemon Italian ice, hibiscus tea. Works well at a range of roast levels. City to Full City.",
@@ -22716,7 +22583,7 @@
 "variant_id":"46558890066070"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22743,12 +22610,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/ethiopia-sweet-marias-sibu-hambela-dabaye-8_1_600x.jpg",
 "country":"Ethiopia",
 "region":"Africa",
-"subregion":null,
+"subregion":"Dame Dabaye, Hambela Wamena, Guji",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Heirloom"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":91.8,
 "altitude":null,
 "notes":null,
 "description":"Delicious and delicate light roasted, refined sweetness, tart acidity, and fragrant accents. Notes of honey, simple syrup, maple, pear, orange marmalade, and floral hints that permeate the aroma. City to City+.",
@@ -22794,7 +22663,7 @@
 "variant_id":"46453373632662"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -22903,7 +22772,7 @@
 "variant_id":"46530071134358"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23013,7 +22882,7 @@
 "variant_id":"46530079162518"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -23041,12 +22910,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/ethiopia-sweet-marias-coffee-guji-uraga--23_600x.jpg",
 "country":"Ethiopia",
 "region":"Africa",
-"subregion":null,
+"subregion":"Uraga, Guji",
 "producer":null,
-"varietals":[],
+"varietals":[
+"Heirloom"
+],
 "process":"Honey",
 "decaf":true,
-"score":null,
+"score":88.0,
 "altitude":null,
 "notes":null,
 "description":"Lively decaf coffee, sweetness that's fairly refined, like simple syrup made with brown sugar. Notes of honey, lemon black tea, chocolate malted grain, cherry cordial, and lemongrass in the nose. City to Full City.",
@@ -23122,7 +22993,7 @@
 "variant_id":"46498393718934"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23232,7 +23103,7 @@
 "variant_id":"46549893742742"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM holiday gifting",
@@ -23344,7 +23215,7 @@
 "variant_id":"67724934414486"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -23456,7 +23327,7 @@
 "variant_id":"67633021780118"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23483,12 +23354,16 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-guatemala-antigua-la-folie-3_3_600x.jpg",
 "country":"Guatemala",
 "region":"Central America",
-"subregion":null,
+"subregion":"Antigua",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon",
+"Caturra",
+"Typica"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":87.6,
 "altitude":null,
 "notes":null,
 "description":"Good cup clarity, bracing highlights and a sweet, refined finish. Notes of cane sugar, marzipan, tangerine, rose hips, with cocoa undertones that can be developed with roast. City to Full City+.",
@@ -23564,7 +23439,7 @@
 "variant_id":"46556994535574"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23674,7 +23549,7 @@
 "variant_id":"46551181066390"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23775,7 +23650,7 @@
 "variant_id":"67727192391830"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23801,12 +23676,15 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-guatemla-huehuetenang-san-pedro-necta-8_1_600x.jpg",
 "country":"Guatemala",
 "region":"Central America",
-"subregion":null,
+"subregion":"Huehuetenango",
 "producer":null,
-"varietals":[],
+"varietals":[
+"Bourbon",
+"Caturra"
+],
 "process":null,
 "decaf":true,
-"score":null,
+"score":87.0,
 "altitude":null,
 "notes":null,
 "description":"Balanced flavors, lightly sweet and malty, capable of deep-toned profiles in dark roasts. Notes of sorghum syrup, malted milk powder, raw almond, baking spice, tea bittering, cocoa. City to Full City+. Good for espresso.",
@@ -23872,7 +23750,7 @@
 "variant_id":"46563520577686"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23961,7 +23839,7 @@
 "variant_id":"67665911808150"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24071,7 +23949,7 @@
 "variant_id":"46565078794390"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24182,7 +24060,7 @@
 "variant_id":"67651787292822"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -24295,7 +24173,7 @@
 "variant_id":"67651800858774"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24377,7 +24255,7 @@
 "variant_id":"67600235167894"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24488,7 +24366,7 @@
 "variant_id":"67633127522454"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24515,14 +24393,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-hawaii-coffee-kona-darnall-estate-1_600x.jpg",
 "country":"Hawaii",
 "region":"Asia-Pacific",
-"subregion":null,
+"subregion":"Holualoa, Kona",
 "producer":null,
 "varietals":[
 "Typica"
 ],
-"process":null,
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":88.2,
 "altitude":null,
 "notes":null,
 "description":"* Limit 2 lb per customer. Balanced sweetness opens up to subtle bright tones, and top note hints that are elegant and clean. Molasses, burnt sugar, brown malt, rose hips tea, citrus, cola, pleasantly sweet finish. City to City+.",
@@ -24538,7 +24416,7 @@
 "variant_id":"46558877876374"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24636,7 +24514,7 @@
 "variant_id":"67698528354454"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24733,7 +24611,7 @@
 "variant_id":"67689895657622"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24759,14 +24637,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/india-sweet-marias-green-coffee-farms-12_600x.jpg",
 "country":"India",
 "region":"Asia-Pacific",
-"subregion":null,
+"subregion":"Chikmagalur, Karnataka",
 "producer":null,
 "varietals":[
 "Robusta"
 ],
-"process":null,
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":86.2,
 "altitude":null,
 "notes":null,
 "description":"Robusta is interesting to taste, but quite different than Arabica. Low sweetness and thick body draw out aggressive roast flavors, with rustic notes of bittering spice, black pepper, kola nut, and tobacco. Full City to French. Good for espresso blending.",
@@ -24792,7 +24670,7 @@
 "variant_id":"67690044358806"
 }
 ],
-"updated_at":"2026-12-07T16:31:03-08:00",
+"updated_at":"2026-12-08T14:23:42-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24848,7 +24726,7 @@
 "variant_id":"67570543558806"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24936,7 +24814,7 @@
 "variant_id":"67665925046422"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25045,7 +24923,7 @@
 "variant_id":"67688124481686"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25155,7 +25033,7 @@
 "variant_id":"67572239073430"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25265,7 +25143,7 @@
 "variant_id":"67633114677398"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25345,7 +25223,7 @@
 "variant_id":"67576936333462"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25371,12 +25249,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-kenya-nyeri-igutha-factory-5_600x.jpg",
 "country":"Kenya",
 "region":"Africa",
-"subregion":null,
+"subregion":"Giathigu, Mukurweini District, Nyeri",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":90.6,
 "altitude":null,
 "notes":null,
 "description":"Pour-overs are a real treat, with bright fruits and tangy accents that feel well integrated into the cup sweetness, and an aromatic top end. P iloncillo sugar, orange, green apple, tamarind, Earl Grey, cardamom . City to Full City.",
@@ -25432,7 +25312,7 @@
 "variant_id":"46536590819478"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25511,7 +25391,7 @@
 "variant_id":"46562543730838"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25620,7 +25500,7 @@
 "variant_id":"67586215248022"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25647,12 +25527,15 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-mexico-coffee-chiapas-5_1_600x.jpg",
 "country":"Mexico",
 "region":"Central America",
-"subregion":null,
+"subregion":"Tenejapa, Chiapas",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Caturra",
+"Typica"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":86.8,
 "altitude":null,
 "notes":null,
 "description":"Balanced profile with restrained sweetness of unrefined sugars, hefty cocoa roast flavors, accents of loose leaf tea and walnut oil, hints of apple and smoked chocolate. City to Full City+.",
@@ -25718,7 +25601,7 @@
 "variant_id":"67568584589462"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -25745,14 +25628,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-nicaragua-cafetalera-buenos-aires-23_4_600x.jpg",
 "country":"Nicaragua",
 "region":"Central America",
-"subregion":null,
+"subregion":"Dipilto, Nueva Segovia",
 "producer":null,
 "varietals":[
-"Maracaturra"
+"Caturra"
 ],
-"process":null,
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":87.3,
 "altitude":null,
 "notes":null,
 "description":"City+ splits the difference between subtle aromatics and fully fleshed out sweetness that comes with a bit more roast development. Notes of brown sugar, Assam tea, marzipan, and clove. City to Full City.",
@@ -25798,7 +25681,7 @@
 "variant_id":"46535580516502"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25907,7 +25790,7 @@
 "variant_id":"46551184408726"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26017,7 +25900,7 @@
 "variant_id":"46532620157078"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26119,7 +26002,7 @@
 "variant_id":"67690004611222"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26166,11 +26049,9 @@
 "variant_id":"67688035156118"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
-"tags":[
-"Store_default"
-],
+"tags":[],
 "first_seen":"2026-11-19",
 "enriched":false,
 "currency":"USD",
@@ -26212,11 +26093,9 @@
 "variant_id":"67694169129110"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
-"tags":[
-"Store_default"
-],
+"tags":[],
 "first_seen":"2026-11-21",
 "enriched":false,
 "currency":"USD",
@@ -26258,7 +26137,7 @@
 "variant_id":"46282405183638"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting",
@@ -26313,7 +26192,7 @@
 "variant_id":"46204781002902"
 }
 ],
-"updated_at":"2026-12-07T16:31:04-08:00",
+"updated_at":"2026-12-08T14:23:43-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26360,7 +26239,7 @@
 "variant_id":"46282513809558"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting",
@@ -26415,7 +26294,7 @@
 "variant_id":"46204805644438"
 }
 ],
-"updated_at":"2026-12-07T16:31:03-08:00",
+"updated_at":"2026-12-08T14:23:42-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -26460,7 +26339,7 @@
 "variant_id":"46287401549974"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-12-05",
@@ -26504,7 +26383,7 @@
 "variant_id":"67698487820438"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting",
@@ -26551,7 +26430,7 @@
 "variant_id":"46205124575382"
 }
 ],
-"updated_at":"2026-12-07T16:31:04-08:00",
+"updated_at":"2026-12-08T14:23:42-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -26605,7 +26484,7 @@
 "variant_id":"46204780839062"
 }
 ],
-"updated_at":"2026-12-07T16:31:04-08:00",
+"updated_at":"2026-12-08T14:23:43-08:00",
 "wholesale":false,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -26654,7 +26533,7 @@
 "variant_id":"46205128605846"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting"
@@ -26679,12 +26558,12 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sumatra-sweet-marias-lintong-aged-3_600x.jpg",
 "country":"Sumatra",
 "region":"Asia-Pacific",
-"subregion":null,
+"subregion":"Lintong Nihuta",
 "producer":null,
 "varietals":[],
 "process":"Wet-hulled",
 "decaf":false,
-"score":null,
+"score":87.3,
 "altitude":null,
 "notes":null,
 "description":"Aged coffees yield intensely rustic flavors that tend to please the wet hulled coffee crowd. Earthy aroma, pungent bittering, brown spices, tobacco, cedar, pepper cask, thick body, and more. City+ to French. Good for espresso.",
@@ -26730,7 +26609,7 @@
 "variant_id":"46426302873750"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26819,7 +26698,7 @@
 "variant_id":"67633144823958"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26926,7 +26805,7 @@
 "variant_id":"67586792882326"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26953,12 +26832,12 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-sumatra-aceh-coffee-5_600x.jpg",
 "country":"Sumatra",
 "region":"Asia-Pacific",
-"subregion":null,
+"subregion":"Aceh",
 "producer":null,
 "varietals":[],
 "process":"Wet-hulled",
 "decaf":false,
-"score":null,
+"score":86.7,
 "altitude":null,
 "notes":null,
 "description":"Rustic earth-toned coffee, intense, brown rice syrup, alder incense, pine resin, tarragon, musky fruit hint, dense bittersweetness helps consolidate the flavors. Best with 48+ hours rest. City+ to French. Good for espresso.",
@@ -27024,7 +26903,7 @@
 "variant_id":"46545128816790"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -27133,7 +27012,7 @@
 "variant_id":"67678590304406"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -27241,7 +27120,7 @@
 "variant_id":"67599925379222"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -27349,7 +27228,7 @@
 "variant_id":"46204810133654"
 }
 ],
-"updated_at":"2026-12-07T16:31:04-08:00",
+"updated_at":"2026-12-08T14:23:43-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view"
@@ -27376,12 +27255,16 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-altiplano-blend_600x.jpg",
 "country":null,
 "region":null,
-"subregion":null,
+"subregion":"Central America",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon",
+"Caturra",
+"Typica"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":87.6,
 "altitude":null,
 "notes":null,
 "description":"Highlights the versatility of Central American coffees, balanced bittersweets, well-integrated acidity, rich chocolate, carbonized sugars, hints of nut and citrus. Blended with espresso in mind, but excellent brewed too. City+ to Full City+. Great for espresso",
@@ -27457,7 +27340,7 @@
 "variant_id":"46566697238678"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27485,12 +27368,12 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sm-espresso-monkey-blend_600x.jpg",
 "country":null,
 "region":null,
-"subregion":null,
+"subregion":"Africa, South America, Central America",
 "producer":null,
 "varietals":[],
 "process":null,
 "decaf":false,
-"score":null,
+"score":88.0,
 "altitude":null,
 "notes":null,
 "description":"We blend this for body, balance between high and low tones, fruited-chocolate, slightly rustic fruit. Good espresso.",
@@ -27566,7 +27449,7 @@
 "variant_id":"46204775301270"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -27592,14 +27475,16 @@
 "title":"Sweet Maria's Ethiopiques Version 2.0",
 "url":"https://www.sweetmarias.com/products/sweet-marias-ethiopiques-version-2-6113",
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-ethiopiques-version-2-s_600x.jpg",
-"country":null,
-"region":null,
+"country":"Ethiopia",
+"region":"Africa",
 "subregion":null,
 "producer":null,
-"varietals":[],
+"varietals":[
+"Heirloom"
+],
 "process":null,
 "decaf":false,
-"score":null,
+"score":90.4,
 "altitude":null,
 "notes":null,
 "description":"Velvety-textured shot, bittersweet and fruited, with a long lasting finish. Chocolate coated berry, raspberry laced truffles, hints of citrus, spiced cocoa, and creamy chocolate ganache. Full City to Full City+. Good for espresso.",
@@ -27675,7 +27560,7 @@
 "variant_id":"46529702625430"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27710,7 +27595,7 @@
 ],
 "process":"Monsooned",
 "decaf":false,
-"score":null,
+"score":86.6,
 "altitude":null,
 "notes":null,
 "description":"A potent blend for espresso beverages, and ideal for milk drinks. Caramel sweetness turns pleasingly pungent; bittering spice, cacao, dark cocoa, savory notes, long aftertaste. Monsoon coffee and a small percentage of Robusta add crema and body. Full City+ to French roast. Good for espresso.",
@@ -27786,7 +27671,7 @@
 "variant_id":"46567030423702"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -27812,16 +27697,16 @@
 "title":"Sweet Maria's Moka Kadir Blend",
 "url":"https://www.sweetmarias.com/products/sweet-marias-moka-kadir-blend-4463",
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sm-moka-kadir-blend_600x.jpg",
-"country":null,
-"region":null,
-"subregion":null,
+"country":"Yemen",
+"region":"Arabia",
+"subregion":"Yemen, Ethiopia",
 "producer":null,
 "varietals":[
-"Mokka"
+"Heirloom"
 ],
 "process":"Natural",
 "decaf":false,
-"score":null,
+"score":88.2,
 "altitude":null,
 "notes":null,
 "description":"The all dry process Moka Kadir blend offers an underpinning of rich chocolate low tones, rustic palm sugar-type sweetness, earthy dried fruits, velvety mouthfeel, and finishing hints that are bittersweet and leathery. Full City to French. Good for espresso.",
@@ -27897,7 +27782,7 @@
 "variant_id":"46538089824406"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -28005,7 +27890,7 @@
 "variant_id":"46204774842518"
 }
 ],
-"updated_at":"2026-12-07T16:31:04-08:00",
+"updated_at":"2026-12-08T14:23:43-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -28119,7 +28004,7 @@
 "variant_id":"67679311528086"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -28149,8 +28034,10 @@
 "region":"Africa",
 "subregion":null,
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon"
+],
+"process":"Washed",
 "decaf":false,
 "score":null,
 "altitude":null,
@@ -28168,7 +28055,7 @@
 "variant_id":"46558875353238"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28276,7 +28163,7 @@
 "variant_id":"67572126122134"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -28304,12 +28191,15 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-uganda-kapchorwa-2_600x.jpg",
 "country":"Uganda",
 "region":"Africa",
-"subregion":null,
+"subregion":"Kabeywa, Kapchorwa",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Bourbon",
+"Caturra"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":88.0,
 "altitude":null,
 "notes":null,
 "description":"Light roasts brew balanced sweetness and structured flavors. Sweet notes of creamy caramel, dark toffee, and raw sugar, along with hints of lemon and dried goji berry that highlight acidity. City to City+.",
@@ -28318,7 +28208,7 @@
 "title":"1 LB",
 "price":8.05,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":8.05,
 "size_class":"home",
@@ -28328,7 +28218,7 @@
 "title":"2 LB",
 "price":15.8,
 "grams":907.184,
-"available":true,
+"available":false,
 "lb":2.0,
 "price_per_lb":7.9,
 "size_class":"home",
@@ -28338,7 +28228,7 @@
 "title":"5 LB",
 "price":38.0,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":7.6,
 "size_class":"home",
@@ -28348,14 +28238,14 @@
 "title":"10 LB",
 "price":73.0,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":7.3,
 "size_class":"box",
 "variant_id":"46518413361302"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "SM green staff",
@@ -28364,7 +28254,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":7.3,
 "min_price":8.05,
 "size_classes":[
@@ -28465,7 +28355,7 @@
 "variant_id":"67651792601238"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -28493,12 +28383,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-yemen-coffee-saih-valley-9_600x.jpg",
 "country":"Yemen",
 "region":"Arabia",
-"subregion":null,
+"subregion":"Khulan Amer District, Sa'ada",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Heirloom"
+],
+"process":"Natural",
 "decaf":false,
-"score":null,
+"score":87.8,
 "altitude":null,
 "notes":null,
 "description":"Fruit-accented profiles, intensely rustic and bittersweet coffee, notes of dark corn syrup, toasted grain, pumpkin bread, freeze dried fruit, leather, Cumin, bittering chocolate. City+ to French. Good for espresso.",
@@ -28574,7 +28466,7 @@
 "variant_id":"46536695611542"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28601,12 +28493,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-yemen-coffee-saih-valley-2_1_600x.jpg",
 "country":"Yemen",
 "region":"Arabia",
-"subregion":null,
+"subregion":"Haima Dakhliya, and Kharijea Districts, Sana'a governorate",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Heirloom"
+],
+"process":"Natural",
 "decaf":false,
-"score":null,
+"score":88.3,
 "altitude":null,
 "notes":null,
 "description":"Baking spice notes make a strong showing, along with classic Yemeni flavors that are deep toned, earthy, and appropriately rustic. Fenugreek, saffron cookie, sesame oil, tangy roast flavors. City+ to French. Good for espresso.",
@@ -28682,7 +28576,7 @@
 "variant_id":"46548228800662"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28792,7 +28686,7 @@
 "variant_id":"67657065496726"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28862,7 +28756,7 @@
 "variant_id":"67673447694486"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -28970,7 +28864,7 @@
 "variant_id":"67600223961238"
 }
 ],
-"updated_at":"2026-12-07T16:31:02-08:00",
+"updated_at":"2026-12-08T14:23:41-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -29061,7 +28955,7 @@
 "variant_id":"41969779605593"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29161,7 +29055,7 @@
 "variant_id":"47347318849625"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29249,7 +29143,7 @@
 "variant_id":"47908141203545"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29354,7 +29248,7 @@
 "variant_id":"41855664881753"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29402,7 +29296,7 @@
 "title":"1 lb - $11.69/lb",
 "price":11.69,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":11.69,
 "size_class":"home",
@@ -29412,7 +29306,7 @@
 "title":"3 lbs - $11.49/lb",
 "price":34.47,
 "grams":1360.7759999999998,
-"available":true,
+"available":false,
 "lb":3.0,
 "price_per_lb":11.49,
 "size_class":"home",
@@ -29422,7 +29316,7 @@
 "title":"5 lbs - $11.29/lb",
 "price":56.45,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":11.29,
 "size_class":"home",
@@ -29459,7 +29353,7 @@
 "variant_id":"42850128167001"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29478,8 +29372,8 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
-"min_price_per_lb":11.29,
+"in_stock":false,
+"min_price_per_lb":10.69,
 "min_price":11.69,
 "size_classes":[
 "home",
@@ -29557,7 +29451,7 @@
 "variant_id":"42858258071641"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29666,7 +29560,7 @@
 "variant_id":"42140534374489"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29766,7 +29660,7 @@
 "variant_id":"41100813074521"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29876,7 +29770,7 @@
 "variant_id":"42358809755737"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29944,7 +29838,7 @@
 "variant_id":"47953282334809"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Almonds",
@@ -30013,7 +29907,7 @@
 "variant_id":"47927437394009"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -30082,7 +29976,7 @@
 "variant_id":"47927952932953"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -30151,7 +30045,7 @@
 "variant_id":"47951803940953"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -30258,7 +30152,7 @@
 "variant_id":"42140545876057"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30370,7 +30264,7 @@
 "variant_id":"42793507061849"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30481,7 +30375,7 @@
 "variant_id":"41855632474201"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30592,7 +30486,7 @@
 "variant_id":"42923047125081"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30693,7 +30587,7 @@
 "variant_id":"40581381750873"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30801,7 +30695,7 @@
 "variant_id":"42469074337881"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30907,7 +30801,7 @@
 "variant_id":"43044643438681"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31009,7 +30903,7 @@
 "variant_id":"42975758745689"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31117,7 +31011,7 @@
 "variant_id":"41855703482457"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -31224,7 +31118,7 @@
 "variant_id":"42545199448153"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -31334,7 +31228,7 @@
 "variant_id":"41912356470873"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -31442,7 +31336,7 @@
 "variant_id":"41855707775065"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31550,7 +31444,7 @@
 "variant_id":"41855709085785"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31658,7 +31552,7 @@
 "variant_id":"41855710691417"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31741,7 +31635,7 @@
 "title":"10 lbs - $14.24/lb",
 "price":142.4,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":14.24,
 "size_class":"box",
@@ -31758,7 +31652,7 @@
 "variant_id":"42554471252057"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31778,7 +31672,7 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":14.24,
+"min_price_per_lb":14.39,
 "min_price":14.69,
 "size_classes":[
 "home",
@@ -31858,7 +31752,7 @@
 "variant_id":"44257192673369"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31966,7 +31860,7 @@
 "variant_id":"41855716819033"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32074,7 +31968,7 @@
 "variant_id":"41855725207641"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32185,7 +32079,7 @@
 "variant_id":"41855771443289"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32285,7 +32179,7 @@
 "variant_id":"43200430473305"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32358,7 +32252,7 @@
 "title":"5 lbs - $12.19/lb",
 "price":60.95,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":12.19,
 "size_class":"home",
@@ -32385,7 +32279,7 @@
 "variant_id":"40397557792857"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32405,7 +32299,7 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":12.19,
+"min_price_per_lb":12.34,
 "min_price":12.49,
 "size_classes":[
 "home",
@@ -32495,7 +32389,7 @@
 "variant_id":"43592663269465"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32605,7 +32499,7 @@
 "variant_id":"41855933972569"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32685,7 +32579,7 @@
 "variant_id":"44959991365721"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32754,7 +32648,7 @@
 "variant_id":"47326356406361"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32823,7 +32717,7 @@
 "variant_id":"47326339530841"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32919,7 +32813,7 @@
 "variant_id":"42269696884825"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -33029,7 +32923,7 @@
 "variant_id":"42612113768537"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33126,7 +33020,7 @@
 "variant_id":"43029814640729"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33226,7 +33120,7 @@
 "variant_id":"43030598287449"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33326,7 +33220,7 @@
 "variant_id":"42997312847961"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -33434,7 +33328,7 @@
 "variant_id":"42299392163929"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -33514,7 +33408,7 @@
 "variant_id":"41929099051097"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33613,7 +33507,7 @@
 "variant_id":"43255649665113"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33721,7 +33615,7 @@
 "variant_id":"41855816269913"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33801,7 +33695,7 @@
 "variant_id":"47612257370201"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33908,7 +33802,7 @@
 "variant_id":"41855822889049"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Complex",
@@ -34013,7 +33907,7 @@
 "variant_id":"41855834751065"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -34121,7 +34015,7 @@
 "variant_id":"41855853953113"
 }
 ],
-"updated_at":"2026-12-07T19:31:18-05:00",
+"updated_at":"2026-12-08T17:24:19-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -34226,7 +34120,7 @@
 "variant_id":"43289102286937"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Blends",
@@ -34331,7 +34225,7 @@
 "variant_id":"43441027448921"
 }
 ],
-"updated_at":"2026-12-07T19:31:17-05:00",
+"updated_at":"2026-12-08T17:24:17-05:00",
 "wholesale":false,
 "tags":[
 "Blends",
@@ -34429,7 +34323,7 @@
 "variant_id":"42835119079513"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34527,7 +34421,7 @@
 "variant_id":"4171413159964"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34626,7 +34520,7 @@
 "variant_id":"43146582851673"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -34711,7 +34605,7 @@
 "variant_id":"42839538204761"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34791,7 +34685,7 @@
 "variant_id":"29133544521"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34870,7 +34764,7 @@
 "variant_id":"29130651529"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34949,7 +34843,7 @@
 "variant_id":"29133533321"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35026,7 +34920,7 @@
 "variant_id":"29133532681"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35103,7 +34997,7 @@
 "variant_id":"29133542985"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35180,7 +35074,7 @@
 "variant_id":"43590423904345"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35257,7 +35151,7 @@
 "variant_id":"43590827311193"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35334,7 +35228,7 @@
 "variant_id":"43590851297369"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35421,7 +35315,7 @@
 "variant_id":"41787226390617"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35432,83 +35326,6 @@
 "in_stock":true,
 "min_price_per_lb":34.45,
 "min_price":35.0,
-"size_classes":[
-"home",
-"box"
-],
-"last_in_stock":"2026-12-08"
-},
-{
-"id":"thetaridge:8664407945",
-"supplier":"Theta Ridge Coffee",
-"supplier_key":"thetaridge",
-"title":"Monsooned Malabar",
-"url":"https://thetaridgecoffee.com/products/monsooned-malabar",
-"image":"https://cdn.shopify.com/s/files/1/1698/1055/files/GolGumbaz2_altered_600x.jpg",
-"country":null,
-"region":null,
-"subregion":null,
-"producer":null,
-"varietals":[],
-"process":"Monsooned",
-"decaf":false,
-"score":null,
-"altitude":null,
-"notes":null,
-"description":"A delicious sweetness along with wonderful spice qualities such as nutmeg, pepper, clove and cardamom also hints of tropical fruits. Exposing the coffee beans to the monsoon rains softens the acidity. Check our website for more info",
-"variants":[
-{
-"title":"1 pound",
-"price":7.95,
-"grams":453.592,
-"available":true,
-"lb":1.0,
-"price_per_lb":7.95,
-"size_class":"home",
-"variant_id":"29130656457"
-},
-{
-"title":"3 pounds",
-"price":22.8,
-"grams":1360.7759999999998,
-"available":true,
-"lb":3.0,
-"price_per_lb":7.6,
-"size_class":"home",
-"variant_id":"29130656521"
-},
-{
-"title":"5 pounds",
-"price":38.0,
-"grams":2267.96,
-"available":true,
-"lb":5.0,
-"price_per_lb":7.6,
-"size_class":"home",
-"variant_id":"29130656585"
-},
-{
-"title":"10 pounds",
-"price":74.0,
-"grams":4535.92,
-"available":true,
-"lb":10.0,
-"price_per_lb":7.4,
-"size_class":"box",
-"variant_id":"29130656649"
-}
-],
-"updated_at":"2026-12-07T19:31:19-05:00",
-"wholesale":false,
-"tags":[
-"woo_import_1"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":true,
-"min_price_per_lb":7.4,
-"min_price":7.95,
 "size_classes":[
 "home",
 "box"
@@ -35567,7 +35384,7 @@
 "variant_id":"40464891904089"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35636,7 +35453,7 @@
 "variant_id":"40464894885977"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35713,7 +35530,7 @@
 "variant_id":"13929958801497"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35790,7 +35607,7 @@
 "variant_id":"41843214876761"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35867,7 +35684,7 @@
 "variant_id":"29130655881"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35944,7 +35761,7 @@
 "variant_id":"29133533065"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -36025,7 +35842,7 @@
 "variant_id":"29133556297"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -36112,7 +35929,7 @@
 "variant_id":"40040358674521"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -36190,7 +36007,7 @@
 "variant_id":"42652135227481"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -36269,7 +36086,7 @@
 "variant_id":"43635133481049"
 }
 ],
-"updated_at":"2026-12-07T19:31:19-05:00",
+"updated_at":"2026-12-08T17:24:21-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
