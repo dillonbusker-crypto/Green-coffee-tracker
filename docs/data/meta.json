@@ -1,28 +1,28 @@
 {
-"generated_at":"2026-12-10T01:30:07+00:00",
-"count":483,
-"in_stock":422,
-"new_today":13,
+"generated_at":"2026-12-11T04:23:57+00:00",
+"count":482,
+"in_stock":418,
+"new_today":6,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
 "count":97,
-"in_stock":87,
-"with_score":78,
+"in_stock":84,
+"with_score":53,
 "error":null,
-"seconds":18.0,
+"seconds":12.6,
 "scraped":485
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
 "ships_from":"US",
-"count":35,
-"in_stock":35,
+"count":34,
+"in_stock":33,
 "with_score":0,
 "error":null,
-"seconds":0.5,
-"scraped":35
+"seconds":0.7,
+"scraped":34
 },
 "coffeebeancorral":{
 "name":"Coffee Bean Corral",
@@ -38,10 +38,10 @@
 "name":"The Captain's Coffee",
 "ships_from":"US",
 "count":55,
-"in_stock":55,
+"in_stock":54,
 "with_score":0,
 "error":null,
-"seconds":2.0,
+"seconds":2.3,
 "scraped":363
 },
 "thetaridge":{
@@ -58,27 +58,27 @@
 "name":"Prodigal Coffee",
 "ships_from":"US",
 "count":5,
-"in_stock":4,
+"in_stock":5,
 "with_score":0,
 "error":null,
 "seconds":0.5,
-"scraped":6
+"scraped":5
 },
 "hacea":{
 "name":"Hacea Coffee Source",
 "ships_from":"US",
-"count":47,
+"count":45,
 "in_stock":44,
 "with_score":0,
 "error":null,
-"seconds":0.5,
-"scraped":48
+"seconds":0.7,
+"scraped":46
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
-"count":51,
-"in_stock":36,
+"count":54,
+"in_stock":37,
 "with_score":0,
 "error":null,
 "seconds":4.8,
@@ -87,21 +87,21 @@
 "greenbeanery":{
 "name":"Green Beanery",
 "ships_from":"CA",
-"count":33,
-"in_stock":33,
+"count":34,
+"in_stock":34,
 "with_score":13,
 "error":null,
-"seconds":3.7,
-"scraped":36
+"seconds":4.7,
+"scraped":37
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":80,
-"in_stock":65,
+"count":78,
+"in_stock":64,
 "with_score":0,
 "error":null,
-"seconds":31.6,
+"seconds":35.2,
 "scraped":151
 }
 },
