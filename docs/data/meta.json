@@ -1,108 +1,108 @@
 {
-"generated_at":"2026-12-11T04:23:57+00:00",
-"count":482,
-"in_stock":418,
-"new_today":6,
+"generated_at":"2026-12-12T04:11:02+00:00",
+"count":485,
+"in_stock":421,
+"new_today":3,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
 "count":97,
-"in_stock":84,
-"with_score":53,
-"error":null,
-"seconds":12.6,
-"scraped":485
+"in_stock":0,
+"with_score":0,
+"error":"FetchBlocked: 403 for https://www.sweetmarias.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
 "ships_from":"US",
 "count":34,
-"in_stock":33,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":0.7,
-"scraped":34
+"error":"FetchBlocked: 403 for https://www.bodhileafcoffee.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "coffeebeancorral":{
 "name":"Coffee Bean Corral",
 "ships_from":"US",
 "count":57,
-"in_stock":42,
-"with_score":1,
-"error":null,
-"seconds":0.9,
-"scraped":89
+"in_stock":0,
+"with_score":0,
+"error":"FetchBlocked: 403 for https://www.coffeebeancorral.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "captainscoffee":{
 "name":"The Captain's Coffee",
 "ships_from":"US",
 "count":55,
-"in_stock":54,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":2.3,
-"scraped":363
+"error":"FetchBlocked: 403 for https://thecaptainscoffee.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "thetaridge":{
 "name":"Theta Ridge Coffee",
 "ships_from":"US",
 "count":23,
-"in_stock":21,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":0.4,
-"scraped":27
+"error":"FetchBlocked: 403 for https://thetaridgecoffee.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "prodigal":{
 "name":"Prodigal Coffee",
 "ships_from":"US",
 "count":5,
-"in_stock":5,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":0.5,
-"scraped":5
+"error":"FetchBlocked: 403 for https://getprodigal.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "hacea":{
 "name":"Hacea Coffee Source",
 "ships_from":"US",
 "count":45,
-"in_stock":44,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":0.7,
-"scraped":46
+"error":"FetchBlocked: 403 for https://haceacoffee.com/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
 "count":54,
-"in_stock":37,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":4.8,
-"scraped":670
+"error":"FetchBlocked: 403 for https://happymugcoffee.com/products.json?limit=250&page=1",
+"seconds":0.2,
+"stale":true
 },
 "greenbeanery":{
 "name":"Green Beanery",
 "ships_from":"CA",
 "count":34,
-"in_stock":34,
-"with_score":13,
-"error":null,
-"seconds":4.7,
-"scraped":37
+"in_stock":0,
+"with_score":0,
+"error":"FetchBlocked: 403 for https://greenbeanery.ca/products.json?limit=250&page=1",
+"seconds":0.1,
+"stale":true
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":78,
-"in_stock":64,
+"count":81,
+"in_stock":67,
 "with_score":0,
 "error":null,
-"seconds":35.2,
-"scraped":151
+"seconds":38.7,
+"scraped":154
 }
 },
 "size_labels":{

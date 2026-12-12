@@ -1,6 +1,6 @@
 {
-"generated_at":"2026-12-11T04:23:57+00:00",
-"count":482,
+"generated_at":"2026-12-12T04:11:02+00:00",
+"count":485,
 "coffees":[
 {
 "id":"bodhileaf:8874497835182",
@@ -75,7 +75,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:2537032581200",
@@ -148,7 +149,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:10552736845",
@@ -206,7 +208,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8875529175214",
@@ -282,7 +285,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:7756058788014",
@@ -358,7 +362,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9213817159854",
@@ -435,7 +440,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9261094666414",
@@ -511,7 +517,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9261118390446",
@@ -587,7 +594,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8591490711726",
@@ -660,7 +668,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:6703884173486",
@@ -734,7 +743,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:6199663394990",
@@ -806,7 +816,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9207015669934",
@@ -880,7 +891,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9120304234670",
@@ -955,7 +967,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:7094349953",
@@ -1032,7 +1045,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:15440810639534",
@@ -1106,7 +1120,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:15440820175022",
@@ -1181,7 +1196,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:2537130328144",
@@ -1254,7 +1270,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8024121344174",
@@ -1332,7 +1349,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9084939960494",
@@ -1386,7 +1404,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9239609639086",
@@ -1462,7 +1481,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:6226030166190",
@@ -1519,7 +1539,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:6755302703278",
@@ -1594,7 +1615,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8084927938734",
@@ -1670,7 +1692,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"bodhileaf:8964881186990",
@@ -1744,7 +1767,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:15502924906670",
@@ -1817,7 +1841,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9207002103982",
@@ -1891,7 +1916,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9206611116206",
@@ -1968,7 +1994,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:9206603645102",
@@ -2043,7 +2070,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8964059365550",
@@ -2120,7 +2148,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:2365510337",
@@ -2188,7 +2217,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:15502961344686",
@@ -2262,7 +2292,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8947173228718",
@@ -2337,7 +2368,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:4501570289744",
@@ -2413,7 +2445,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"bodhileaf:8472376836270",
@@ -2488,7 +2521,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"burman:10",
@@ -2545,7 +2579,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:312086",
@@ -2601,7 +2635,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:58",
@@ -2658,7 +2692,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:269698",
@@ -2781,6 +2815,67 @@
 "last_in_stock":"2026-12-10"
 },
 {
+"id":"burman:118325",
+"supplier":"Burman Coffee Traders",
+"supplier_key":"burman",
+"title":"Brazil Premium Cerrado Mineiro – Fazenda Sao Bernardo – Natural Processed",
+"url":"https://burmancoffee.com/product/green-coffee-beans/brazil-cerrado-sao-bernardo-natural/",
+"image":"https://burmancoffee.com/wp-content/uploads/2026/12/Brazil-Cerrado-Fazenda-Sao-Bernardo-Natural-Processed-200x200.jpg",
+"country":"Brazil",
+"region":"South America",
+"subregion":"Minas Gerais",
+"producer":null,
+"varietals":[
+"Arara",
+"Catuai",
+"Mundo Novo",
+"Topazio"
+],
+"process":"Natural",
+"decaf":false,
+"score":null,
+"altitude":"1020 masl",
+"notes":null,
+"description":"Coming from a wonderful family farm, owned by Roberto Queiroz do Nascimento, known locally as Betinho. The farm sits at an average altitude of 1020 masl with an average temperature of 23°C, and it grows Mundo Novo, Red Catuaí, Topázio, Rubi, Paraíso, Arara and IPR 100. Betinho is the second generation of a family that helped build Patrocínio (their municipality) around coffee. His father, Mario Alves do Nascimento…",
+"variants":[
+{
+"title":"1 lb",
+"price":6.49,
+"grams":453.592,
+"available":true,
+"lb":1.0,
+"price_per_lb":6.49,
+"size_class":"home",
+"variant_id":"118325"
+}
+],
+"updated_at":null,
+"wholesale":false,
+"tags":[
+"Arrived 12/11/26",
+"All Coffees",
+"All In Stock Items",
+"Brazil",
+"Burman Picks",
+"Dark",
+"Light",
+"Low Acidity",
+"Medium",
+"Natural",
+"New Arrivals"
+],
+"first_seen":"2026-12-12",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":6.49,
+"min_price":6.49,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-12"
+},
+{
 "id":"burman:225834",
 "supplier":"Burman Coffee Traders",
 "supplier_key":"burman",
@@ -2894,7 +2989,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:140676",
@@ -3069,7 +3164,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:108772",
@@ -3130,7 +3225,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:92953",
@@ -3189,7 +3284,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:92776",
@@ -3359,7 +3454,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:428",
@@ -3415,7 +3510,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:288072",
@@ -3471,7 +3566,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:22138",
@@ -3531,7 +3626,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:145851",
@@ -3587,7 +3682,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:85792",
@@ -3647,7 +3742,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:105032",
@@ -3705,7 +3800,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:119037",
@@ -3764,7 +3859,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:119909",
@@ -3822,7 +3917,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:339278",
@@ -3939,7 +4034,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:263875",
@@ -3997,7 +4092,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:181718",
@@ -4230,7 +4325,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:271248",
@@ -4410,7 +4505,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:122995",
@@ -4470,7 +4565,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:68814",
@@ -4528,7 +4623,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:133015",
@@ -4586,7 +4681,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:44783",
@@ -4644,7 +4739,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:33323",
@@ -4702,7 +4797,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:230853",
@@ -4760,7 +4855,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2448",
@@ -4823,7 +4918,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2430",
@@ -4881,7 +4976,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:242",
@@ -4939,7 +5034,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:3049",
@@ -4997,7 +5092,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:126588",
@@ -5058,7 +5153,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2453",
@@ -5119,7 +5214,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2455",
@@ -5180,7 +5275,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:338239",
@@ -5240,7 +5335,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:271219",
@@ -5298,7 +5393,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:188022",
@@ -5358,7 +5453,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:55879",
@@ -5417,7 +5512,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:124358",
@@ -5532,7 +5627,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:217095",
@@ -5559,11 +5654,11 @@
 "variants":[
 {
 "title":"1 lb",
-"price":8.29,
+"price":9.29,
 "grams":453.592,
 "available":true,
 "lb":1.0,
-"price_per_lb":8.29,
+"price_per_lb":9.29,
 "size_class":"home",
 "variant_id":"217095"
 }
@@ -5587,12 +5682,12 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":8.29,
-"min_price":8.29,
+"min_price_per_lb":9.29,
+"min_price":9.29,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:291748",
@@ -5652,7 +5747,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:239685",
@@ -5712,7 +5807,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:138825",
@@ -5774,7 +5869,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:3218",
@@ -5832,7 +5927,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2458",
@@ -5891,7 +5986,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:76853",
@@ -5949,7 +6044,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:185886",
@@ -6007,7 +6102,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:282457",
@@ -6065,7 +6160,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:109458",
@@ -6123,7 +6218,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:109833",
@@ -6181,7 +6276,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:75009",
@@ -6239,7 +6334,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:338383",
@@ -6296,7 +6391,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:282460",
@@ -6354,7 +6449,123 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
+},
+{
+"id":"burman:282465",
+"supplier":"Burman Coffee Traders",
+"supplier_key":"burman",
+"title":"Panama Super Exotic El Salto – Finca Camiseta – Laurina – Natural Processed",
+"url":"https://burmancoffee.com/product/green-coffee-beans/panama-el-salto-laurina-natural/",
+"image":"https://burmancoffee.com/wp-content/uploads/2025/10/Panama-Premium-Deluxe-El-Santo-Coffee-Laurina-Natural-Processed--200x200.png",
+"country":"Panama",
+"region":"Central America",
+"subregion":"Boquete",
+"producer":"Finca Camiseta",
+"varietals":[
+"Laurina"
+],
+"process":"Natural",
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":"ROASTING NOTES",
+"description":"El Salto • Bajo Boquete — Panama Panama El Salto Finca Camiseta Laurina Natural Region El Salto, Bajo Boquete • Process Natural (Dry) • Variety Laurina • Altitude 1,500+ m QUALITIES: fruity • sweet • vibrant RECOMMENDED ROAST: Medium–Light CHAFF LEVEL: Moderate (more than washed) What is Laurina coffee? Laurina is a special strain of coffee with very low caffeine levels, although it still has some, in a sense it is…",
+"variants":[
+{
+"title":"1 lb",
+"price":53.99,
+"grams":453.592,
+"available":true,
+"lb":1.0,
+"price_per_lb":53.99,
+"size_class":"home",
+"variant_id":"282465"
+}
+],
+"updated_at":null,
+"wholesale":false,
+"tags":[
+"Arrived 11/10/2026",
+"All Coffees",
+"All In Stock Items",
+"Burman Picks",
+"Central America",
+"Fruity",
+"High Acidity",
+"Light",
+"Medium",
+"Natural",
+"Panama"
+],
+"first_seen":"2026-12-12",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":53.99,
+"min_price":53.99,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-12"
+},
+{
+"id":"burman:282464",
+"supplier":"Burman Coffee Traders",
+"supplier_key":"burman",
+"title":"Panama Super Exotic – El Salto Finca Camiseta – Laurina Washed Processed",
+"url":"https://burmancoffee.com/product/green-coffee-beans/panama-el-salto-laurina-washed/",
+"image":"https://burmancoffee.com/wp-content/uploads/2025/10/Panama-Premium-Deluxe-El-Santo-Coffee-Laurina-Washed-Processed-200x200.png",
+"country":"Panama",
+"region":"Central America",
+"subregion":"El Salto, Bajo Boquete • Process Washed • Variety Laurina",
+"producer":"El Salto Finca Camiseta",
+"varietals":[
+"Laurina"
+],
+"process":"Washed",
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":"ROASTING NOTES",
+"description":"El Salto • Bajo Boquete — Panama El Salto – Finca Camiseta – Laurina (Washed) Region El Salto, Bajo Boquete • Process Washed • Variety Laurina • Altitude 1,500+ m QUALITIES: clean • sweet • smooth RECOMMENDED ROAST: Light–Medium (lean light) CHAFF LEVEL: Low What is Laurina coffee? Laurina is a special strain of coffee with very low caffeine levels, although it still has some, in a sense it is as close to “natural”…",
+"variants":[
+{
+"title":"1 lb",
+"price":53.99,
+"grams":453.592,
+"available":true,
+"lb":1.0,
+"price_per_lb":53.99,
+"size_class":"home",
+"variant_id":"282464"
+}
+],
+"updated_at":null,
+"wholesale":false,
+"tags":[
+"Arrived 11/10/2026",
+"All Coffees",
+"All In Stock Items",
+"Burman Picks",
+"Central America",
+"High Acidity",
+"Light",
+"Medium",
+"Not-fruity",
+"Panama",
+"Single Origin"
+],
+"first_seen":"2026-12-12",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":53.99,
+"min_price":53.99,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:11969",
@@ -6410,7 +6621,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2563",
@@ -6466,7 +6677,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2558",
@@ -6522,7 +6733,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:2561",
@@ -6578,7 +6789,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:121161",
@@ -6634,7 +6845,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:73227",
@@ -6690,7 +6901,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:285371",
@@ -6748,7 +6959,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:238853",
@@ -6806,7 +7017,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:278750",
@@ -6864,7 +7075,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:238845",
@@ -6922,7 +7133,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:182078",
@@ -6982,7 +7193,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"burman:18580",
@@ -7040,7 +7251,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-12"
 },
 {
 "id":"coffeebeancorral:8927612240008",
@@ -7087,7 +7298,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927618957448",
@@ -7134,7 +7346,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615844488",
@@ -7181,7 +7394,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615254664",
@@ -7228,7 +7442,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9140724727944",
@@ -7274,7 +7489,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:10323895484552",
@@ -7320,7 +7536,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-05"
+"last_in_stock":"2026-12-05",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8992809844872",
@@ -7367,7 +7584,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612797064",
@@ -7414,7 +7632,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614730376",
@@ -7461,7 +7680,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-27"
+"last_in_stock":"2026-11-27",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616860296",
@@ -7510,7 +7730,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-05"
+"last_in_stock":"2026-12-05",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613452424",
@@ -7557,7 +7778,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-27"
+"last_in_stock":"2026-11-27",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8992801554568",
@@ -7605,7 +7827,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-03",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615942792",
@@ -7652,7 +7875,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612272776",
@@ -7699,7 +7923,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-29"
+"last_in_stock":"2026-11-29",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9110244884616",
@@ -7747,7 +7972,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612305544",
@@ -7795,7 +8021,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614828680",
@@ -7842,7 +8069,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612534920",
@@ -7889,7 +8117,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614763144",
@@ -7938,7 +8167,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614992520",
@@ -7987,7 +8217,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-29"
+"last_in_stock":"2026-11-29",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9140778860680",
@@ -8033,7 +8264,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9145096503432",
@@ -8079,7 +8311,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:15519017468040",
@@ -8127,7 +8360,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616172168",
@@ -8174,7 +8408,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612665992",
@@ -8221,7 +8456,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612698760",
@@ -8270,7 +8506,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9123569172616",
@@ -8316,7 +8553,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-28"
+"last_in_stock":"2026-11-28",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615320200",
@@ -8363,7 +8601,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-27"
+"last_in_stock":"2026-11-27",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613091976",
@@ -8411,7 +8650,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613059208",
@@ -8460,7 +8700,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927612993672",
@@ -8507,7 +8748,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614959752",
@@ -8560,7 +8802,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615352968",
@@ -8607,7 +8850,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614501000",
@@ -8654,7 +8898,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614861448",
@@ -8701,7 +8946,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614599304",
@@ -8748,7 +8994,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:15550562107528",
@@ -8797,7 +9044,8 @@
 "size_classes":[
 "sample"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615549576",
@@ -8844,7 +9092,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-05"
+"last_in_stock":"2026-12-05",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613354120",
@@ -8891,7 +9140,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616336008",
@@ -8938,7 +9188,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613583496",
@@ -8985,7 +9236,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613616264",
@@ -9032,7 +9284,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616073864",
@@ -9081,7 +9334,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927617581192",
@@ -9129,7 +9383,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-29"
+"last_in_stock":"2026-11-29",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616499848",
@@ -9178,7 +9433,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614337160",
@@ -9225,7 +9481,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614435464",
@@ -9273,7 +9530,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:9117899161736",
@@ -9319,7 +9577,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927615647880",
@@ -9367,7 +9626,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613714568",
@@ -9414,7 +9674,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8987722678408",
@@ -9461,7 +9722,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927618498696",
@@ -9510,7 +9772,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613878408",
@@ -9560,7 +9823,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927613976712",
@@ -9612,7 +9876,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:15393975009416",
@@ -9660,7 +9925,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927614075016",
@@ -9708,7 +9974,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-04"
+"last_in_stock":"2026-12-04",
+"stale":true
 },
 {
 "id":"coffeebeancorral:8927616434312",
@@ -9758,7 +10025,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:2602095107",
@@ -9887,7 +10155,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1620781187",
@@ -10013,7 +10282,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:2991184643",
@@ -10138,7 +10408,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:7414947053648",
@@ -10262,7 +10533,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1616505731",
@@ -10386,7 +10658,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:12091972358",
@@ -10437,7 +10710,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:4756667957328",
@@ -10564,7 +10838,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:7463241285712",
@@ -10690,7 +10965,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:7374468841552",
@@ -10816,7 +11092,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1614228291",
@@ -10943,7 +11220,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1571186212944",
@@ -11071,7 +11349,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1620717955",
@@ -11199,7 +11478,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:4538843791440",
@@ -11323,7 +11603,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:4748439683152",
@@ -11450,7 +11731,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1614139203",
@@ -11577,7 +11859,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1615065219",
@@ -11703,7 +11986,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1619527875",
@@ -11826,7 +12110,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:79765831686",
@@ -11948,7 +12233,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1619537539",
@@ -12071,7 +12357,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:4088532230",
@@ -12192,7 +12479,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:6617481117776",
@@ -12241,7 +12529,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1614151427",
@@ -12368,7 +12657,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:10208522630",
@@ -12491,7 +12781,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1616937987",
@@ -12615,7 +12906,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1614724163",
@@ -12736,7 +13028,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1620718275",
@@ -12863,7 +13156,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:6668930875472",
@@ -12919,7 +13213,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1620722051",
@@ -13045,7 +13340,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1614179843",
@@ -13172,7 +13468,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:9890357766",
@@ -13295,7 +13592,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:4669425418320",
@@ -13424,7 +13722,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1619538179",
@@ -13549,7 +13848,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1619827587",
@@ -13676,7 +13976,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"greenbeanery:1620715203",
@@ -13800,7 +14101,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:6802121523338",
@@ -13882,7 +14184,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9248401031306",
@@ -13965,7 +14268,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-03",
+"stale":true
 },
 {
 "id":"hacea:7597198704778",
@@ -14048,7 +14352,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9248378093706",
@@ -14130,7 +14435,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9214992842890",
@@ -14213,7 +14519,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9398143254666",
@@ -14295,7 +14602,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9058021245066",
@@ -14381,7 +14689,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9058176729226",
@@ -14467,7 +14776,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9150132715658",
@@ -14551,7 +14861,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9337158238346",
@@ -14635,7 +14946,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9237261222026",
@@ -14719,7 +15031,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9387546280074",
@@ -14814,7 +15127,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9395809288330",
@@ -14909,7 +15223,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9384408187018",
@@ -14992,7 +15307,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:16422742032522",
@@ -15074,7 +15390,8 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9295877111946",
@@ -15156,7 +15473,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9410258403466",
@@ -15238,7 +15556,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9410039283850",
@@ -15320,7 +15639,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8864394477706",
@@ -15401,7 +15721,8 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8864392544394",
@@ -15482,7 +15803,8 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9353837871242",
@@ -15565,7 +15887,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9395773374602",
@@ -15646,7 +15969,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8671961940106",
@@ -15738,7 +16062,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9384055111818",
@@ -15819,7 +16144,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9449581805706",
@@ -15901,7 +16227,8 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9293186367626",
@@ -15983,7 +16310,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9273693044874",
@@ -16066,7 +16394,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8882238324874",
@@ -16150,7 +16479,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8882236129418",
@@ -16232,7 +16562,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8882174820490",
@@ -16314,7 +16645,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8694440099978",
@@ -16398,7 +16730,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8695794172042",
@@ -16481,7 +16814,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9469668327562",
@@ -16565,7 +16899,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9469315842186",
@@ -16647,7 +16982,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9313861337226",
@@ -16729,7 +17065,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9313863663754",
@@ -16812,7 +17149,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9264631283850",
@@ -16897,7 +17235,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9027416948874",
@@ -16977,7 +17316,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9180005466250",
@@ -17062,7 +17402,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9237152792714",
@@ -17148,7 +17489,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8660691386506",
@@ -17232,7 +17574,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:8685260341386",
@@ -17315,7 +17658,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9065220636810",
@@ -17395,7 +17739,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9072658972810",
@@ -17475,7 +17820,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"hacea:9066022600842",
@@ -17557,7 +17903,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956908269656",
@@ -17603,7 +17950,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1997165985880",
@@ -17649,7 +17997,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"happymug:9372046885151",
@@ -17696,7 +18045,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956908826712",
@@ -17742,7 +18092,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956909219928",
@@ -17789,7 +18140,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-29"
+"last_in_stock":"2026-11-29",
+"stale":true
 },
 {
 "id":"happymug:1956918493272",
@@ -17835,7 +18187,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:8900702044447",
@@ -17884,7 +18237,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:4579304669272",
@@ -17931,7 +18285,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:9402344702239",
@@ -17977,7 +18332,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-04"
+"last_in_stock":"2026-12-04",
+"stale":true
 },
 {
 "id":"happymug:1956913283160",
@@ -18023,7 +18379,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"happymug:4892485091416",
@@ -18069,7 +18426,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-03",
+"stale":true
 },
 {
 "id":"happymug:1956919312472",
@@ -18115,7 +18473,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956907581528",
@@ -18161,7 +18520,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10329639977247",
@@ -18209,7 +18569,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"happymug:1956920950872",
@@ -18255,7 +18616,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:2028608716888",
@@ -18302,7 +18664,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956908466264",
@@ -18349,7 +18712,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-04"
+"last_in_stock":"2026-12-04",
+"stale":true
 },
 {
 "id":"happymug:1956917117016",
@@ -18395,7 +18759,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956913348696",
@@ -18442,7 +18807,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956917608536",
@@ -18491,7 +18857,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10623283101983",
@@ -18540,7 +18907,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:2028883902552",
@@ -18588,7 +18956,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-05"
+"last_in_stock":"2026-12-05",
+"stale":true
 },
 {
 "id":"happymug:1956915150936",
@@ -18636,7 +19005,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:4677590515800",
@@ -18684,7 +19054,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956914495576",
@@ -18732,7 +19103,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"happymug:4003753918552",
@@ -18779,7 +19151,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"happymug:8121595789599",
@@ -18825,7 +19198,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:2018466791512",
@@ -18871,7 +19245,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956919869528",
@@ -18917,7 +19292,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10648916525343",
@@ -18963,7 +19339,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"happymug:7180033032280",
@@ -19011,7 +19388,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956909088856",
@@ -19057,7 +19435,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10104334352671",
@@ -19103,7 +19482,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956909121624",
@@ -19150,7 +19530,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:7251118686296",
@@ -19196,7 +19577,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:9777354604831",
@@ -19243,7 +19625,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10586186219807",
@@ -19289,7 +19672,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:4737676804184",
@@ -19336,7 +19720,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"happymug:10511163228447",
@@ -19385,7 +19770,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10594523316511",
@@ -19431,7 +19817,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956913578072",
@@ -19477,7 +19864,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10445677396255",
@@ -19525,7 +19913,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:8029450666271",
@@ -19572,7 +19961,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:4405450702936",
@@ -19618,7 +20008,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956729454680",
@@ -19664,7 +20055,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:9272717345055",
@@ -19710,7 +20102,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10667153424671",
@@ -19757,7 +20150,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-03",
+"stale":true
 },
 {
 "id":"happymug:1956917248088",
@@ -19803,7 +20197,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"happymug:1956908367960",
@@ -19852,7 +20247,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:10120735031583",
@@ -19899,7 +20295,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-03",
+"stale":true
 },
 {
 "id":"happymug:1956914135128",
@@ -19946,7 +20343,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:1956727062616",
@@ -19992,7 +20390,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-11-29"
+"last_in_stock":"2026-11-29",
+"stale":true
 },
 {
 "id":"happymug:1956920262744",
@@ -20040,7 +20439,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"happymug:8973699318047",
@@ -20086,7 +20486,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"prodigal:9585353523439",
@@ -20155,7 +20556,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"prodigal:9665591738607",
@@ -20213,7 +20615,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"prodigal:9388439797999",
@@ -20283,7 +20686,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"prodigal:9820380692719",
@@ -20331,7 +20735,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"prodigal:9627377303791",
@@ -20400,7 +20805,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8665518145686",
@@ -20466,7 +20872,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:15412487356566",
@@ -20565,7 +20972,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15407587426454",
@@ -20664,7 +21072,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8665502810262",
@@ -20772,7 +21181,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8665504252054",
@@ -20880,7 +21290,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585662102",
@@ -20950,7 +21361,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585596566",
@@ -21051,7 +21463,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819860118",
@@ -21132,7 +21545,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:15413651701910",
@@ -21233,7 +21647,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819958422",
@@ -21334,7 +21749,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701566102",
@@ -21411,7 +21827,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819925654",
@@ -21459,7 +21876,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"sweetmarias:15398462914710",
@@ -21558,7 +21976,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819892886",
@@ -21637,7 +22056,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"sweetmarias:15394756395158",
@@ -21745,7 +22165,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8695247470742",
@@ -21853,7 +22274,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701402262",
@@ -21961,7 +22383,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15398462881942",
@@ -22072,7 +22495,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15412487422102",
@@ -22180,7 +22604,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585563798",
@@ -22279,7 +22704,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15407587459222",
@@ -22379,7 +22805,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819991190",
@@ -22478,7 +22905,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15413651734678",
@@ -22588,7 +23016,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8698272514198",
@@ -22697,7 +23126,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"sweetmarias:15396912726166",
@@ -22808,7 +23238,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8687894102166",
@@ -22918,7 +23349,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8696575623318",
@@ -23026,7 +23458,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:8676439720086",
@@ -23103,7 +23536,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:8687894069398",
@@ -23213,7 +23647,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8687894134934",
@@ -23324,7 +23759,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8678017433750",
@@ -23432,7 +23868,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8672908902550",
@@ -23543,7 +23980,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15412487454870",
@@ -23655,7 +24093,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15394756427926",
@@ -23766,7 +24205,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701435030",
@@ -23874,7 +24314,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8672908804246",
@@ -23984,7 +24425,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15412487389334",
@@ -24084,7 +24526,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8695247503510",
@@ -24181,7 +24624,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15398462816406",
@@ -24270,7 +24714,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8694618980502",
@@ -24378,7 +24823,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15396912693398",
@@ -24490,7 +24936,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15396912660630",
@@ -24602,7 +25049,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8694618882198",
@@ -24683,7 +25131,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8694618849430",
@@ -24795,7 +25244,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8694664593558",
@@ -24843,7 +25293,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15407587491990",
@@ -24942,7 +25393,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585694870",
@@ -25039,7 +25491,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8652530352278",
@@ -25097,7 +25550,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:10314325295254",
@@ -25153,7 +25607,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15398462849174",
@@ -25242,7 +25697,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585629334",
@@ -25352,7 +25808,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701729942",
@@ -25462,7 +25919,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15394756362390",
@@ -25572,7 +26030,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701303958",
@@ -25651,7 +26110,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-05"
+"last_in_stock":"2026-12-05",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701697174",
@@ -25738,7 +26198,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8696575557782",
@@ -25815,7 +26276,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"sweetmarias:15413651636374",
@@ -25925,7 +26387,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15393089552534",
@@ -26035,7 +26498,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:10314325229718",
@@ -26133,7 +26597,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8683006427286",
@@ -26212,7 +26677,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8683006460054",
@@ -26322,7 +26788,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8683006361750",
@@ -26432,7 +26899,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15405585727638",
@@ -26533,7 +27001,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15406810300566",
@@ -26577,7 +27046,8 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15407608758422",
@@ -26621,7 +27091,8 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8624852041878",
@@ -26666,7 +27137,8 @@
 "min_price_per_lb":null,
 "min_price":33.5,
 "size_classes":[],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:8600547524758",
@@ -26723,7 +27195,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8624880189590",
@@ -26768,7 +27241,8 @@
 "min_price_per_lb":null,
 "min_price":35.5,
 "size_classes":[],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600554864790",
@@ -26823,7 +27297,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8626310545558",
@@ -26865,7 +27340,8 @@
 "min_price_per_lb":null,
 "min_price":46.05,
 "size_classes":[],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15408201007254",
@@ -26913,7 +27389,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-06"
+"last_in_stock":"2026-12-06",
+"stale":true
 },
 {
 "id":"sweetmarias:8600781848726",
@@ -26957,7 +27434,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600547426454",
@@ -27016,7 +27494,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600785059990",
@@ -27062,7 +27541,8 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8667017052310",
@@ -27139,7 +27619,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"sweetmarias:15394756329622",
@@ -27228,7 +27709,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15393089486998",
@@ -27336,7 +27818,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8690701533334",
@@ -27433,7 +27916,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15403819827350",
@@ -27543,7 +28027,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:15393670561942",
@@ -27651,7 +28136,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600556994710",
@@ -27759,7 +28245,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600546017430",
@@ -27868,7 +28355,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600545951894",
@@ -27977,7 +28465,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8687613673622",
@@ -28086,7 +28575,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600545919126",
@@ -28197,7 +28687,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8652518686870",
@@ -28305,7 +28796,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600545886358",
@@ -28417,7 +28909,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8600752586902",
@@ -28530,7 +29023,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8681869901974",
@@ -28576,7 +29070,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8681869672598",
@@ -28685,7 +29180,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8681869639830",
@@ -28763,7 +29259,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-08"
+"last_in_stock":"2026-12-08",
+"stale":true
 },
 {
 "id":"sweetmarias:8681869770902",
@@ -28874,7 +29371,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8687613739158",
@@ -28982,7 +29480,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8693701640342",
@@ -29090,7 +29589,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8693701673110",
@@ -29200,7 +29700,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8687613771926",
@@ -29268,7 +29769,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"sweetmarias:8693701607574",
@@ -29378,7 +29880,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7824747135065",
@@ -29479,7 +29982,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9521388847193",
@@ -29579,7 +30083,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9723978940505",
@@ -29662,7 +30167,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7473598464089",
@@ -29769,7 +30275,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8082626150489",
@@ -29877,7 +30384,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8084384415833",
@@ -29974,7 +30482,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7906096775257",
@@ -30084,7 +30593,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7557354455129",
@@ -30184,7 +30694,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7957883060313",
@@ -30294,7 +30805,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9736352989273",
@@ -30361,7 +30873,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9731101392985",
@@ -30430,7 +30943,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9731249438809",
@@ -30499,7 +31013,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9736288272473",
@@ -30568,7 +31083,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7906102542425",
@@ -30676,7 +31192,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8062464000089",
@@ -30788,7 +31305,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7298605842521",
@@ -30898,7 +31416,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8106177429593",
@@ -31010,7 +31529,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7349182791769",
@@ -31111,7 +31631,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7223874912345",
@@ -31217,7 +31738,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8119917576281",
@@ -31319,7 +31841,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7497529819225",
@@ -31426,7 +31949,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7605495562329",
@@ -31530,7 +32054,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8001396375641",
@@ -31638,7 +32163,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7808163381337",
@@ -31748,7 +32274,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7291883454553",
@@ -31856,7 +32383,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7544520999001",
@@ -31964,7 +32492,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7395838296153",
@@ -32072,7 +32601,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8003119284313",
@@ -32172,7 +32702,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8304200515673",
@@ -32272,7 +32803,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7346256183385",
@@ -32380,7 +32912,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7697224925273",
@@ -32488,7 +33021,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7785307504729",
@@ -32599,7 +33133,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8184883544153",
@@ -32699,7 +33234,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7229400481881",
@@ -32799,7 +33335,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8267469717593",
@@ -32909,7 +33446,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7785653469273",
@@ -33019,7 +33557,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9810231885913",
@@ -33094,7 +33633,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8396881199193",
@@ -33173,7 +33713,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9514894131289",
@@ -33242,7 +33783,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9514891149401",
@@ -33310,7 +33852,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7937299906649",
@@ -33408,7 +33951,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8014058455129",
@@ -33515,7 +34059,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-10",
+"stale":true
 },
 {
 "id":"captainscoffee:8134887800921",
@@ -33615,7 +34160,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8135086342233",
@@ -33715,7 +34261,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8126376411225",
@@ -33815,7 +34362,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7944497102937",
@@ -33923,7 +34471,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7812841078873",
@@ -34002,7 +34551,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8202433003609",
@@ -34102,7 +34652,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7557336858713",
@@ -34210,7 +34761,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:9636267491417",
@@ -34289,7 +34841,8 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7473498947673",
@@ -34394,7 +34947,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7697218043993",
@@ -34502,7 +35056,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:7168227521",
@@ -34607,7 +35162,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8212454965337",
@@ -34712,7 +35268,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"captainscoffee:8250730545241",
@@ -34820,7 +35377,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664406665",
@@ -34908,7 +35466,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664835209",
@@ -35005,7 +35564,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8167494778969",
@@ -35102,7 +35662,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:7806946508889",
@@ -35190,7 +35751,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664834185",
@@ -35269,7 +35831,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664407369",
@@ -35348,7 +35911,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664832393",
@@ -35427,7 +35991,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664832137",
@@ -35504,7 +36069,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664833609",
@@ -35581,7 +36147,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8267177787481",
@@ -35658,7 +36225,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8267232215129",
@@ -35735,7 +36303,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8267235524697",
@@ -35812,7 +36381,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664834377",
@@ -35899,7 +36469,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:7279250440281",
@@ -35968,7 +36539,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-11-28"
+"last_in_stock":"2026-11-28",
+"stale":true
 },
 {
 "id":"thetaridge:7279199223897",
@@ -36037,7 +36609,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-02"
+"last_in_stock":"2026-12-02",
+"stale":true
 },
 {
 "id":"thetaridge:1532168732761",
@@ -36114,7 +36687,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:7781420236889",
@@ -36191,7 +36765,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664407689",
@@ -36268,7 +36843,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664832265",
@@ -36345,7 +36921,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8664836233",
@@ -36426,7 +37003,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:7089608228953",
@@ -36514,7 +37092,8 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8023762796633",
@@ -36591,7 +37170,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 },
 {
 "id":"thetaridge:8276869251161",
@@ -36670,7 +37250,8 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-11"
+"last_in_stock":"2026-12-11",
+"stale":true
 }
 ]
 }
