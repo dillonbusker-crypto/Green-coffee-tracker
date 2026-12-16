@@ -1,28 +1,28 @@
 {
-"generated_at":"2026-12-15T08:38:57+00:00",
+"generated_at":"2026-12-16T05:01:40+00:00",
 "count":479,
-"in_stock":422,
-"new_today":3,
+"in_stock":417,
+"new_today":1,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
 "count":96,
-"in_stock":84,
-"with_score":53,
+"in_stock":81,
+"with_score":51,
 "error":null,
-"seconds":12.2,
+"seconds":12.7,
 "scraped":484
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
 "ships_from":"US",
-"count":33,
-"in_stock":30,
+"count":34,
+"in_stock":31,
 "with_score":0,
 "error":null,
-"seconds":0.6,
-"scraped":33
+"seconds":0.9,
+"scraped":34
 },
 "coffeebeancorral":{
 "name":"Coffee Bean Corral",
@@ -31,7 +31,7 @@
 "in_stock":38,
 "with_score":1,
 "error":null,
-"seconds":0.9,
+"seconds":1.0,
 "scraped":88
 },
 "captainscoffee":{
@@ -41,7 +41,7 @@
 "in_stock":53,
 "with_score":0,
 "error":null,
-"seconds":2.3,
+"seconds":2.6,
 "scraped":354
 },
 "thetaridge":{
@@ -51,7 +51,7 @@
 "in_stock":21,
 "with_score":0,
 "error":null,
-"seconds":0.4,
+"seconds":0.6,
 "scraped":27
 },
 "prodigal":{
@@ -61,7 +61,7 @@
 "in_stock":5,
 "with_score":0,
 "error":null,
-"seconds":0.4,
+"seconds":0.8,
 "scraped":5
 },
 "hacea":{
@@ -81,7 +81,7 @@
 "in_stock":43,
 "with_score":0,
 "error":null,
-"seconds":4.7,
+"seconds":4.8,
 "scraped":674
 },
 "greenbeanery":{
@@ -91,18 +91,18 @@
 "in_stock":35,
 "with_score":13,
 "error":null,
-"seconds":3.5,
+"seconds":5.3,
 "scraped":38
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":78,
-"in_stock":66,
+"count":77,
+"in_stock":63,
 "with_score":0,
 "error":null,
-"seconds":32.1,
-"scraped":154
+"seconds":37.8,
+"scraped":157
 }
 },
 "size_labels":{
