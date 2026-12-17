@@ -1,38 +1,38 @@
 {
-"generated_at":"2026-12-16T20:16:29+00:00",
-"count":476,
-"in_stock":415,
-"new_today":4,
+"generated_at":"2026-12-17T17:13:00+00:00",
+"count":465,
+"in_stock":411,
+"new_today":5,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
-"count":90,
-"in_stock":81,
-"with_score":51,
+"count":89,
+"in_stock":84,
+"with_score":49,
 "error":null,
-"seconds":12.8,
-"scraped":478
+"seconds":14.3,
+"scraped":477
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
 "ships_from":"US",
 "count":34,
-"in_stock":31,
+"in_stock":30,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.6,
 "scraped":34
 },
 "coffeebeancorral":{
 "name":"Coffee Bean Corral",
 "ships_from":"US",
-"count":49,
-"in_stock":38,
+"count":45,
+"in_stock":35,
 "with_score":1,
 "error":null,
-"seconds":1.3,
-"scraped":88
+"seconds":0.9,
+"scraped":86
 },
 "captainscoffee":{
 "name":"The Captain's Coffee",
@@ -41,13 +41,13 @@
 "in_stock":53,
 "with_score":0,
 "error":null,
-"seconds":2.2,
+"seconds":2.5,
 "scraped":354
 },
 "thetaridge":{
 "name":"Theta Ridge Coffee",
 "ships_from":"US",
-"count":23,
+"count":22,
 "in_stock":22,
 "with_score":0,
 "error":null,
@@ -61,7 +61,7 @@
 "in_stock":4,
 "with_score":0,
 "error":null,
-"seconds":0.4,
+"seconds":0.5,
 "scraped":5
 },
 "hacea":{
@@ -71,37 +71,37 @@
 "in_stock":47,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.6,
 "scraped":48
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
-"count":60,
-"in_stock":41,
+"count":58,
+"in_stock":40,
 "with_score":0,
 "error":null,
-"seconds":4.9,
+"seconds":5.3,
 "scraped":674
 },
 "greenbeanery":{
 "name":"Green Beanery",
 "ships_from":"CA",
-"count":35,
-"in_stock":35,
+"count":34,
+"in_stock":33,
 "with_score":13,
 "error":null,
-"seconds":3.6,
-"scraped":38
+"seconds":3.9,
+"scraped":37
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":78,
+"count":76,
 "in_stock":63,
 "with_score":0,
 "error":null,
-"seconds":33.8,
+"seconds":33.5,
 "scraped":158
 }
 },
