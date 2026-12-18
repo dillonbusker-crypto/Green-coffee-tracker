@@ -1,5 +1,5 @@
 {
-"generated_at":"2026-12-17T17:13:00+00:00",
+"generated_at":"2026-12-18T16:46:13+00:00",
 "count":465,
 "coffees":[
 {
@@ -56,7 +56,7 @@
 "variant_id":"47042297462958"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -129,7 +129,7 @@
 "variant_id":"21856810565712"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "castillo",
@@ -148,7 +148,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:10552736845",
@@ -190,7 +190,7 @@
 "variant_id":"68443602583726"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -206,7 +206,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8875529175214",
@@ -260,7 +260,7 @@
 "variant_id":"47045857181870"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Caturra",
@@ -282,7 +282,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:7756058788014",
@@ -336,7 +336,7 @@
 "variant_id":"43191438901422"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -358,7 +358,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9213817159854",
@@ -414,7 +414,7 @@
 "variant_id":"48920465965230"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -435,7 +435,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9261094666414",
@@ -489,7 +489,7 @@
 "variant_id":"49329799004334"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -511,7 +511,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9261118390446",
@@ -565,7 +565,7 @@
 "variant_id":"49329837310126"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -587,7 +587,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8591490711726",
@@ -642,7 +642,7 @@
 "variant_id":"45819603419310"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -660,7 +660,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:6703884173486",
@@ -715,7 +715,7 @@
 "variant_id":"39779152265390"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -734,7 +734,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:6199663394990",
@@ -789,7 +789,7 @@
 "variant_id":"37822505255086"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -806,7 +806,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:15556705747118",
@@ -860,7 +860,7 @@
 "variant_id":"68584522088622"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "bourbon",
@@ -879,7 +879,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9207015669934",
@@ -933,7 +933,7 @@
 "variant_id":"48890267041966"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Experimental",
@@ -953,7 +953,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:7094349953",
@@ -1012,7 +1012,7 @@
 "variant_id":"28634839679056"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -1084,7 +1084,7 @@
 "variant_id":"67885812908206"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Bali",
@@ -1104,7 +1104,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:15440820175022",
@@ -1159,7 +1159,7 @@
 "variant_id":"67885853409454"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Bali",
@@ -1179,7 +1179,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:2537130328144",
@@ -1234,7 +1234,7 @@
 "variant_id":"21857179959376"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1252,7 +1252,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8024121344174",
@@ -1308,7 +1308,7 @@
 "variant_id":"44091292156078"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "1",
@@ -1330,7 +1330,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9084939960494",
@@ -1364,7 +1364,7 @@
 "variant_id":"47761031168174"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1384,7 +1384,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9239609639086",
@@ -1439,7 +1439,7 @@
 "variant_id":"49287754776750"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -1496,7 +1496,7 @@
 "variant_id":"37880198889646"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Coffee Week",
@@ -1517,7 +1517,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:6755302703278",
@@ -1572,7 +1572,7 @@
 "variant_id":"39868564799662"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "blendoff",
@@ -1592,7 +1592,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8084927938734",
@@ -1649,7 +1649,7 @@
 "variant_id":"44242317246638"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "bourbon",
@@ -1720,7 +1720,7 @@
 "variant_id":"47341432438958"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Decaf",
@@ -1742,7 +1742,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:15502924906670",
@@ -1796,7 +1796,7 @@
 "variant_id":"68218000343214"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -1815,7 +1815,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9207002103982",
@@ -1870,7 +1870,7 @@
 "variant_id":"48890240434350"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -1889,7 +1889,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9206611116206",
@@ -1946,7 +1946,7 @@
 "variant_id":"48889760612526"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -1966,7 +1966,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:9206603645102",
@@ -2021,7 +2021,7 @@
 "variant_id":"48889741836462"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2041,7 +2041,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8964059365550",
@@ -2097,7 +2097,7 @@
 "variant_id":"47337682141358"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2118,7 +2118,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:2365510337",
@@ -2170,7 +2170,7 @@
 "variant_id":"21393818386512"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -2186,7 +2186,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:15502961344686",
@@ -2241,7 +2241,7 @@
 "variant_id":"68218109755566"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "good for any roast level",
@@ -2260,7 +2260,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8947173228718",
@@ -2314,7 +2314,7 @@
 "variant_id":"47265994834094"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "AFRICASALE",
@@ -2335,7 +2335,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:4501570289744",
@@ -2389,7 +2389,7 @@
 "variant_id":"32065076396112"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "catimor",
@@ -2411,7 +2411,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"bodhileaf:8472376836270",
@@ -2466,7 +2466,7 @@
 "variant_id":"45360863740078"
 }
 ],
-"updated_at":"2026-12-17T09:13:14-08:00",
+"updated_at":"2026-12-18T08:46:24-08:00",
 "wholesale":false,
 "tags":[
 "citrusy",
@@ -2486,7 +2486,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:10",
@@ -2543,7 +2543,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:312086",
@@ -2599,7 +2599,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:58",
@@ -2656,7 +2656,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:269698",
@@ -2716,7 +2716,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:292542",
@@ -2837,7 +2837,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:225834",
@@ -3016,7 +3016,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:275545",
@@ -3074,7 +3074,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:108772",
@@ -3135,7 +3135,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:92953",
@@ -3194,7 +3194,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:141456",
@@ -3250,7 +3250,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:259508",
@@ -3306,7 +3306,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:428",
@@ -3362,7 +3362,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:288072",
@@ -3418,7 +3418,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:22138",
@@ -3447,7 +3447,7 @@
 "title":"1 lb",
 "price":8.99,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":8.99,
 "size_class":"home",
@@ -3472,7 +3472,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":8.99,
 "min_price":8.99,
 "size_classes":[
@@ -3534,7 +3534,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:85792",
@@ -3594,7 +3594,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:105032",
@@ -3652,7 +3652,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:119037",
@@ -3711,7 +3711,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:119909",
@@ -3769,7 +3769,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:339278",
@@ -3886,7 +3886,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:263875",
@@ -3944,7 +3944,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:181718",
@@ -4119,7 +4119,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:271248",
@@ -4239,7 +4239,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:122995",
@@ -4268,7 +4268,7 @@
 "title":"1 lb",
 "price":8.99,
 "grams":453.592,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":8.99,
 "size_class":"home",
@@ -4293,13 +4293,13 @@
 "first_seen":"2026-11-06",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":8.99,
 "min_price":8.99,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-15"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:68814",
@@ -4326,7 +4326,7 @@
 "title":"1 lb",
 "price":12.49,
 "grams":453.592,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":12.49,
 "size_class":"home",
@@ -4351,13 +4351,13 @@
 "first_seen":"2026-12-10",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":12.49,
 "min_price":12.49,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-16"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:133015",
@@ -4473,7 +4473,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:33323",
@@ -4531,7 +4531,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:230853",
@@ -4589,7 +4589,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2448",
@@ -4652,7 +4652,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2430",
@@ -4710,7 +4710,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:242",
@@ -4768,7 +4768,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:3049",
@@ -4826,7 +4826,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:126588",
@@ -4887,7 +4887,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2453",
@@ -4948,7 +4948,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2455",
@@ -5009,7 +5009,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:338239",
@@ -5038,7 +5038,7 @@
 "title":"1 lb",
 "price":7.99,
 "grams":453.592,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":7.99,
 "size_class":"home",
@@ -5063,13 +5063,13 @@
 "first_seen":"2026-11-07",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":7.99,
 "min_price":7.99,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-16"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:271219",
@@ -5127,7 +5127,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:188022",
@@ -5187,7 +5187,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:55879",
@@ -5246,7 +5246,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:343028",
@@ -5305,7 +5305,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:217095",
@@ -5365,7 +5365,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:291748",
@@ -5394,7 +5394,7 @@
 "title":"1 lb",
 "price":6.99,
 "grams":453.592,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":6.99,
 "size_class":"home",
@@ -5419,13 +5419,13 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":6.99,
 "min_price":6.99,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-14"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:239685",
@@ -5454,7 +5454,7 @@
 "title":"1 lb",
 "price":9.79,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":9.79,
 "size_class":"home",
@@ -5479,7 +5479,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":9.79,
 "min_price":9.79,
 "size_classes":[
@@ -5547,7 +5547,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:3218",
@@ -5664,7 +5664,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:76853",
@@ -5722,7 +5722,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:185886",
@@ -5780,7 +5780,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:282457",
@@ -5838,7 +5838,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:109458",
@@ -5896,7 +5896,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:109833",
@@ -5954,7 +5954,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:75009",
@@ -6012,7 +6012,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:338383",
@@ -6069,7 +6069,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:282460",
@@ -6127,7 +6127,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:282465",
@@ -6185,7 +6185,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:282464",
@@ -6243,7 +6243,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:11969",
@@ -6299,7 +6299,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2563",
@@ -6355,7 +6355,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2558",
@@ -6411,7 +6411,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:2561",
@@ -6467,7 +6467,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:121161",
@@ -6523,7 +6523,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:73227",
@@ -6579,7 +6579,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:285371",
@@ -6637,7 +6637,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:238853",
@@ -6695,7 +6695,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:278750",
@@ -6753,7 +6753,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:238845",
@@ -6811,7 +6811,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:182078",
@@ -6871,7 +6871,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"burman:18580",
@@ -6929,7 +6929,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927612240008",
@@ -6961,7 +6961,7 @@
 "variant_id":"46123985240200"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -6977,7 +6977,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927618957448",
@@ -7009,7 +7009,7 @@
 "variant_id":"46212319576200"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7025,7 +7025,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927615844488",
@@ -7057,7 +7057,7 @@
 "variant_id":"46212244144264"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7073,7 +7073,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:9140724727944",
@@ -7105,7 +7105,7 @@
 "variant_id":"46519641637000"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7120,7 +7120,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:10323895484552",
@@ -7152,7 +7152,7 @@
 "variant_id":"50542245937288"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7199,7 +7199,7 @@
 "variant_id":"46239974097032"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7215,7 +7215,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927616860296",
@@ -7249,7 +7249,7 @@
 "variant_id":"46124046123144"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7266,55 +7266,6 @@
 "home"
 ],
 "last_in_stock":"2026-12-05"
-},
-{
-"id":"coffeebeancorral:8992801554568",
-"supplier":"Coffee Bean Corral",
-"supplier_key":"coffeebeancorral",
-"title":"Colombia: Cattleya,Excelso",
-"url":"https://www.coffeebeancorral.com/products/colombia-cattleya-excelso",
-"image":"https://cdn.shopify.com/s/files/1/0729/1043/8536/files/53-Product_600x.jpg",
-"country":"Colombia",
-"region":"South America",
-"subregion":"Excelso",
-"producer":null,
-"varietals":[],
-"process":null,
-"decaf":false,
-"score":null,
-"altitude":null,
-"notes":"Well balanced, bright, complex acidity, citrus, grapefruit, floral, roasted nut and cocoa, good body, clean finish",
-"description":"Named after Colombia's national flower , Cattleya is a coffee that embodies the beauty, balance, and elegance of one of the world's most celebrated coffee origins. This carefully crafted offering highlights everything coffee lovers appreciate about Colombian coffees—bright acidity, smooth sweetness, and delicate floral complexity. Cattleya is sourced from a network of dedicated smallholder farmers in the Tequendama…",
-"variants":[
-{
-"title":"1 lb",
-"price":7.3,
-"grams":454.0,
-"available":false,
-"lb":1.0,
-"price_per_lb":7.3,
-"size_class":"home",
-"variant_id":"46239940083848"
-}
-],
-"updated_at":"2026-12-17T11:13:15-06:00",
-"wholesale":false,
-"tags":[
-"ALL-GREEN_COFFEE_BEANS",
-"Overstock",
-"sync",
-"test1"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":7.3,
-"min_price":7.3,
-"size_classes":[
-"home"
-],
-"last_in_stock":"2026-12-03"
 },
 {
 "id":"coffeebeancorral:8927615942792",
@@ -7346,7 +7297,7 @@
 "variant_id":"46124021088392"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7362,7 +7313,55 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
+},
+{
+"id":"coffeebeancorral:8927612272776",
+"supplier":"Coffee Bean Corral",
+"supplier_key":"coffeebeancorral",
+"title":"Colombia: El Gato Supremo, Bucaramanga",
+"url":"https://www.coffeebeancorral.com/products/colombia-bucaramanga-el-gato-supremo",
+"image":"https://cdn.shopify.com/s/files/1/0729/1043/8536/files/IMG_9967_600x.jpg",
+"country":"Colombia",
+"region":"South America",
+"subregion":"Bucaramanga",
+"producer":null,
+"varietals":[],
+"process":null,
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":null,
+"description":"An Everyday Luxury silky smooth | easy drinkin' | crowd pleaser This coffee is something special precisely because of what it's not. It's not harsh. It's not in-your-face. It's not some fancy-pants bean you only trot out to show off your well-developed palate. Instead, think of the El Gato Supremo like a warm blanket, a favorite book, or a chat with an old friend. It's gentle, satisfying, comfortable, and familiar…",
+"variants":[
+{
+"title":"1 lb",
+"price":8.0,
+"grams":454.0,
+"available":true,
+"lb":1.0,
+"price_per_lb":8.0,
+"size_class":"home",
+"variant_id":"46123985338504"
+}
+],
+"updated_at":"2026-12-18T10:46:25-06:00",
+"wholesale":false,
+"tags":[
+"ALL-GREEN_COFFEE_BEANS",
+"sync",
+"test1"
+],
+"first_seen":"2026-12-18",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":8.0,
+"min_price":8.0,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:9110244884616",
@@ -7396,7 +7395,7 @@
 "variant_id":"46426430570632"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7411,7 +7410,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927612305544",
@@ -7443,7 +7442,7 @@
 "variant_id":"46123985404040"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7460,7 +7459,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614828680",
@@ -7492,7 +7491,7 @@
 "variant_id":"45909046657160"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7508,7 +7507,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927612534920",
@@ -7540,7 +7539,7 @@
 "variant_id":"46123985666184"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7556,7 +7555,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614763144",
@@ -7590,7 +7589,7 @@
 "variant_id":"45909046591624"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7606,7 +7605,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:9140778860680",
@@ -7638,7 +7637,7 @@
 "variant_id":"46519801118856"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7653,7 +7652,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:9145096503432",
@@ -7685,7 +7684,7 @@
 "variant_id":"46539050942600"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7700,7 +7699,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:15519017468040",
@@ -7734,7 +7733,7 @@
 "variant_id":"68055929782408"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -7749,7 +7748,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927616172168",
@@ -7781,7 +7780,7 @@
 "variant_id":"46124026953864"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7829,7 +7828,7 @@
 "variant_id":"46212240703624"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7845,7 +7844,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613091976",
@@ -7877,7 +7876,7 @@
 "variant_id":"46123987402888"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7894,7 +7893,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613059208",
@@ -7921,14 +7920,14 @@
 "title":"1 lb",
 "price":7.5,
 "grams":454.0,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":7.5,
 "size_class":"home",
 "variant_id":"46123987337352"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7938,13 +7937,13 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":7.5,
 "min_price":7.5,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-14"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927612993672",
@@ -7976,7 +7975,7 @@
 "variant_id":"46123987304584"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -7992,7 +7991,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927615352968",
@@ -8024,7 +8023,7 @@
 "variant_id":"46124009980040"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8040,7 +8039,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614501000",
@@ -8072,7 +8071,7 @@
 "variant_id":"46123995299976"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8088,7 +8087,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614861448",
@@ -8120,7 +8119,7 @@
 "variant_id":"46212242342024"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8136,7 +8135,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614599304",
@@ -8168,7 +8167,7 @@
 "variant_id":"46212243095688"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8184,7 +8183,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:15550562107528",
@@ -8216,7 +8215,7 @@
 "variant_id":"68215792631944"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "Green Tea",
@@ -8234,7 +8233,7 @@
 "size_classes":[
 "sample"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927615549576",
@@ -8266,7 +8265,7 @@
 "variant_id":"46124015550600"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8283,54 +8282,6 @@
 "home"
 ],
 "last_in_stock":"2026-12-05"
-},
-{
-"id":"coffeebeancorral:8927613354120",
-"supplier":"Coffee Bean Corral",
-"supplier_key":"coffeebeancorral",
-"title":"Java: Organic Taman Dadar, Kayumas",
-"url":"https://www.coffeebeancorral.com/products/java-organic-kayumas-taman-dadar",
-"image":"https://cdn.shopify.com/s/files/1/0729/1043/8536/files/IMG_9877_d02ca3cf-a45a-4d55-b7e4-ba141daeeab8_600x.jpg",
-"country":"Java",
-"region":"Asia-Pacific",
-"subregion":"Kayumas",
-"producer":null,
-"varietals":[],
-"process":"Wet-hulled",
-"decaf":false,
-"score":null,
-"altitude":null,
-"notes":"Above average sweetness and body with low acidity and notes of vanilla, dark chocolate, and cedar",
-"description":"Sourced from small, family-owned farms in the Surya Abadi Kayumas cooperative, this coffee is given its hallmark Indonesian profile through a unique process known as wet-hulling – the coffee parchment is removed before drying is completed. On the island of Java, Indonesia, coffee production is regularly dominated by government-run estates, a hierarchy first established in the 18th century. Be that as it may, this…",
-"variants":[
-{
-"title":"1 lb",
-"price":10.85,
-"grams":454.0,
-"available":true,
-"lb":1.0,
-"price_per_lb":10.85,
-"size_class":"home",
-"variant_id":"45909021884552"
-}
-],
-"updated_at":"2026-12-17T11:13:15-06:00",
-"wholesale":false,
-"tags":[
-"ALL-GREEN_COFFEE_BEANS",
-"sync",
-"test1"
-],
-"first_seen":"2026-11-05",
-"enriched":false,
-"currency":"USD",
-"in_stock":true,
-"min_price_per_lb":10.85,
-"min_price":10.85,
-"size_classes":[
-"home"
-],
-"last_in_stock":"2026-12-17"
 },
 {
 "id":"coffeebeancorral:8927616336008",
@@ -8362,7 +8313,7 @@
 "variant_id":"46124034326664"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8378,7 +8329,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613583496",
@@ -8410,7 +8361,7 @@
 "variant_id":"46123987697800"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8426,7 +8377,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613616264",
@@ -8458,7 +8409,7 @@
 "variant_id":"46123987730568"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8506,7 +8457,7 @@
 "variant_id":"46124026724488"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8524,7 +8475,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927616499848",
@@ -8558,7 +8509,7 @@
 "variant_id":"46124034654344"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8574,7 +8525,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614337160",
@@ -8606,7 +8557,7 @@
 "variant_id":"45909041512584"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8654,7 +8605,7 @@
 "variant_id":"46123992416392"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8671,7 +8622,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:9117899161736",
@@ -8703,7 +8654,7 @@
 "variant_id":"46456657838216"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -8718,7 +8669,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927615647880",
@@ -8750,7 +8701,7 @@
 "variant_id":"46124015681672"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8767,7 +8718,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613714568",
@@ -8799,7 +8750,7 @@
 "variant_id":"46123987894408"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8847,7 +8798,7 @@
 "variant_id":"46222048624776"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8863,7 +8814,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927618498696",
@@ -8895,7 +8846,7 @@
 "variant_id":"46124048318600"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8913,7 +8864,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927613976712",
@@ -8949,7 +8900,7 @@
 "variant_id":"46123988287624"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -8966,7 +8917,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:15393975009416",
@@ -9000,7 +8951,7 @@
 "variant_id":"67584661487752"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "sync",
@@ -9015,7 +8966,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"coffeebeancorral:8927614075016",
@@ -9047,7 +8998,7 @@
 "variant_id":"46123991892104"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9098,7 +9049,7 @@
 "variant_id":"46124034621576"
 }
 ],
-"updated_at":"2026-12-17T11:13:15-06:00",
+"updated_at":"2026-12-18T10:46:25-06:00",
 "wholesale":false,
 "tags":[
 "ALL-GREEN_COFFEE_BEANS",
@@ -9115,7 +9066,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:2602095107",
@@ -9221,7 +9172,7 @@
 "variant_id":"7603523971"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -9244,7 +9195,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1620781187",
@@ -9348,7 +9299,7 @@
 "variant_id":"42956613254"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Brazilian coffee",
@@ -9370,7 +9321,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:2991184643",
@@ -9472,7 +9423,7 @@
 "variant_id":"8729527363"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -9495,7 +9446,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:7414947053648",
@@ -9597,7 +9548,7 @@
 "variant_id":"42863955509328"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -9619,7 +9570,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1616505731",
@@ -9721,7 +9672,7 @@
 "variant_id":"4792332867"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -9743,7 +9694,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:10192548742",
@@ -9845,7 +9796,7 @@
 "variant_id":"40765284358"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -9868,7 +9819,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:4756667957328",
@@ -9972,7 +9923,7 @@
 "variant_id":"32733184589904"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10099,7 +10050,7 @@
 "variant_id":"43046563840080"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10121,7 +10072,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:7374468841552",
@@ -10225,7 +10176,7 @@
 "variant_id":"42535544815696"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10247,7 +10198,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:7522731819088",
@@ -10281,7 +10232,7 @@
 "variant_id":"43364968464464"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10305,7 +10256,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1614228291",
@@ -10410,7 +10361,7 @@
 "variant_id":"4786564995"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10432,7 +10383,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1571186212944",
@@ -10538,7 +10489,7 @@
 "variant_id":"12892303687760"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -10560,7 +10511,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1620717955",
@@ -10666,7 +10617,7 @@
 "variant_id":"4801085507"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -10688,7 +10639,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:4538843791440",
@@ -10792,7 +10743,7 @@
 "variant_id":"32183887265872"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -10812,7 +10763,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:4748439683152",
@@ -10916,7 +10867,7 @@
 "variant_id":"32710577193040"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -10939,7 +10890,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1614139203",
@@ -11043,7 +10994,7 @@
 "variant_id":"4786325059"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11066,7 +11017,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1615065219",
@@ -11170,7 +11121,7 @@
 "variant_id":"4788776515"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11192,7 +11143,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1619527875",
@@ -11296,7 +11247,7 @@
 "variant_id":"4798528515"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11315,7 +11266,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:79765831686",
@@ -11417,7 +11368,7 @@
 "variant_id":"590123466758"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -11437,7 +11388,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1619537539",
@@ -11541,7 +11492,7 @@
 "variant_id":"4798561539"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11560,7 +11511,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:4088532230",
@@ -11662,7 +11613,7 @@
 "variant_id":"12417204102"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11681,7 +11632,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:6617481117776",
@@ -11713,7 +11664,7 @@
 "variant_id":"39577240109136"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -11730,7 +11681,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1614151427",
@@ -11800,7 +11751,7 @@
 "title":"10 lb",
 "price":85.68,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":8.57,
 "size_class":"box",
@@ -11837,7 +11788,7 @@
 "variant_id":"4786359939"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -11849,9 +11800,9 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"CAD",
-"in_stock":true,
-"min_price_per_lb":8.57,
-"min_price":85.68,
+"in_stock":false,
+"min_price_per_lb":7.75,
+"min_price":7.09,
 "size_classes":[
 "sample",
 "home",
@@ -11959,7 +11910,7 @@
 "variant_id":"40843988294"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -11980,7 +11931,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1616937987",
@@ -12084,7 +12035,7 @@
 "variant_id":"4793282563"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12104,7 +12055,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1614724163",
@@ -12206,7 +12157,7 @@
 "variant_id":"4787787267"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12225,7 +12176,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1620718275",
@@ -12332,7 +12283,7 @@
 "variant_id":"4801086659"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -12352,7 +12303,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1620722051",
@@ -12458,7 +12409,7 @@
 "variant_id":"4801099779"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12478,7 +12429,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1614179843",
@@ -12586,7 +12537,7 @@
 "variant_id":"4786445571"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12605,7 +12556,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:9890357766",
@@ -12709,7 +12660,7 @@
 "variant_id":"44802513926"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Fair Trade green beans",
@@ -12728,7 +12679,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:4669425418320",
@@ -12798,7 +12749,7 @@
 "title":"10 lb",
 "price":103.68,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":10.37,
 "size_class":"box",
@@ -12835,7 +12786,7 @@
 "variant_id":"32583568097360"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12850,14 +12801,14 @@
 "enriched":false,
 "currency":"CAD",
 "in_stock":true,
-"min_price_per_lb":10.37,
+"min_price_per_lb":12.96,
 "min_price":8.12,
 "size_classes":[
 "sample",
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1619538179",
@@ -12936,7 +12887,7 @@
 "title":"20 lb",
 "price":216.0,
 "grams":9071.84,
-"available":true,
+"available":false,
 "lb":20.0,
 "price_per_lb":10.8,
 "size_class":"box",
@@ -12963,7 +12914,7 @@
 "variant_id":"4798563587"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -12975,14 +12926,14 @@
 "enriched":false,
 "currency":"CAD",
 "in_stock":true,
-"min_price_per_lb":10.8,
+"min_price_per_lb":11.52,
 "min_price":9.5,
 "size_classes":[
 "sample",
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1619827587",
@@ -13088,7 +13039,7 @@
 "variant_id":"4799302211"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "COFFEE BEANS",
@@ -13109,7 +13060,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"greenbeanery:1620715203",
@@ -13213,7 +13164,7 @@
 "variant_id":"4801074307"
 }
 ],
-"updated_at":"2026-12-17T12:13:25-05:00",
+"updated_at":"2026-12-18T11:46:33-05:00",
 "wholesale":false,
 "tags":[
 "Arabica",
@@ -13233,7 +13184,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:6802121523338",
@@ -13295,7 +13246,7 @@
 "variant_id":"43044878909578"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Brazil",
@@ -13315,7 +13266,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9248401031306",
@@ -13342,7 +13293,7 @@
 "title":"500 gram ($19.14 / lb)",
 "price":21.07,
 "grams":500.0,
-"available":true,
+"available":false,
 "lb":1.102,
 "price_per_lb":19.12,
 "size_class":"home",
@@ -13379,7 +13330,7 @@
 "variant_id":"49942541566090"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -13390,9 +13341,9 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
-"min_price_per_lb":19.12,
-"min_price":21.07,
+"in_stock":false,
+"min_price_per_lb":16.29,
+"min_price":10.0,
 "size_classes":[
 "sample",
 "home",
@@ -13460,7 +13411,7 @@
 "variant_id":"43044881498250"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -13481,7 +13432,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9248378093706",
@@ -13543,7 +13494,7 @@
 "variant_id":"49942450012298"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Co-fermentation",
@@ -13563,7 +13514,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9214992842890",
@@ -13625,7 +13576,7 @@
 "variant_id":"49811655557258"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Colombia",
@@ -13646,7 +13597,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9398143254666",
@@ -13708,7 +13659,7 @@
 "variant_id":"50525245210762"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Costa Rica",
@@ -13728,7 +13679,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9058021245066",
@@ -13792,7 +13743,7 @@
 "variant_id":"49416014102666"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -13814,7 +13765,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9058176729226",
@@ -13878,7 +13829,7 @@
 "variant_id":"49416377041034"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -13900,7 +13851,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9150132715658",
@@ -13964,7 +13915,7 @@
 "variant_id":"49629706158218"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -13984,7 +13935,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9337158238346",
@@ -14048,7 +13999,7 @@
 "variant_id":"50329331597450"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14068,7 +14019,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9237261222026",
@@ -14132,7 +14083,7 @@
 "variant_id":"49858535293066"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14152,7 +14103,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9387546280074",
@@ -14226,7 +14177,7 @@
 "variant_id":"50472392229002"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14247,7 +14198,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9395809288330",
@@ -14321,7 +14272,7 @@
 "variant_id":"50510317682826"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "El Salvador",
@@ -14342,7 +14293,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9384408187018",
@@ -14404,7 +14355,7 @@
 "variant_id":"50458653950090"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14425,7 +14376,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:16422742032522",
@@ -14487,7 +14438,7 @@
 "variant_id":"72409734185098"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14507,7 +14458,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9295877111946",
@@ -14569,7 +14520,7 @@
 "variant_id":"50182506152074"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14589,7 +14540,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9410258403466",
@@ -14651,7 +14602,7 @@
 "variant_id":"50574155382922"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14671,7 +14622,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9410039283850",
@@ -14733,7 +14684,7 @@
 "variant_id":"50573726220426"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14753,7 +14704,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:16466613010570",
@@ -14815,7 +14766,7 @@
 "variant_id":"72612104470666"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14836,7 +14787,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:16466283626634",
@@ -14898,7 +14849,7 @@
 "variant_id":"72610961850506"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -14918,7 +14869,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8864394477706",
@@ -14980,7 +14931,7 @@
 "variant_id":"47657777463434"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -14999,7 +14950,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8864392544394",
@@ -15061,7 +15012,7 @@
 "variant_id":"47657764814986"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -15080,7 +15031,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9353837871242",
@@ -15142,7 +15093,7 @@
 "variant_id":"50380748718218"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15163,7 +15114,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9395773374602",
@@ -15225,7 +15176,7 @@
 "variant_id":"50510210957450"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15244,7 +15195,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8671961940106",
@@ -15316,7 +15267,7 @@
 "variant_id":"47053764329610"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Ethiopia",
@@ -15336,7 +15287,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9384055111818",
@@ -15398,7 +15349,7 @@
 "variant_id":"50456815861898"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15417,7 +15368,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9449581805706",
@@ -15479,7 +15430,7 @@
 "variant_id":"50688755237002"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15499,7 +15450,7 @@
 "home",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9293186367626",
@@ -15561,7 +15512,7 @@
 "variant_id":"50176974192778"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15581,7 +15532,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9273693044874",
@@ -15643,7 +15594,7 @@
 "variant_id":"50089681682570"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15664,7 +15615,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8882238324874",
@@ -15728,7 +15679,7 @@
 "variant_id":"47707678605450"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "gesha",
@@ -15748,7 +15699,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8882236129418",
@@ -15812,7 +15763,7 @@
 "variant_id":"47707670839434"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -15830,7 +15781,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8882174820490",
@@ -15894,7 +15845,7 @@
 "variant_id":"47707462697098"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -15912,7 +15863,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8694440099978",
@@ -15976,7 +15927,7 @@
 "variant_id":"47168374866058"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -15996,7 +15947,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8695794172042",
@@ -16060,7 +16011,7 @@
 "variant_id":"47175672365194"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16079,7 +16030,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9469668327562",
@@ -16143,7 +16094,7 @@
 "variant_id":"50758560022666"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16163,7 +16114,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9469315842186",
@@ -16225,7 +16176,7 @@
 "variant_id":"50757564760202"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16245,7 +16196,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9313861337226",
@@ -16307,7 +16258,7 @@
 "variant_id":"50255487238282"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16327,7 +16278,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9313863663754",
@@ -16389,7 +16340,7 @@
 "variant_id":"50255489663114"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16410,7 +16361,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9264631283850",
@@ -16472,7 +16423,7 @@
 "variant_id":"50056016232586"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16495,7 +16446,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9027416948874",
@@ -16557,7 +16508,7 @@
 "variant_id":"48086001418378"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16575,7 +16526,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9180005466250",
@@ -16639,7 +16590,7 @@
 "variant_id":"49698430582922"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16660,7 +16611,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9237152792714",
@@ -16724,7 +16675,7 @@
 "variant_id":"49858310733962"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16746,7 +16697,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8660691386506",
@@ -16810,7 +16761,7 @@
 "variant_id":"47004679405706"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Essentials",
@@ -16830,7 +16781,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:8685260341386",
@@ -16892,7 +16843,7 @@
 "variant_id":"47133899915402"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "anaerobic",
@@ -16913,7 +16864,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9065220636810",
@@ -16975,7 +16926,7 @@
 "variant_id":"49446690848906"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -16993,7 +16944,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9072658972810",
@@ -17055,7 +17006,7 @@
 "variant_id":"49468274278538"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Green Coffee",
@@ -17073,7 +17024,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"hacea:9066022600842",
@@ -17135,7 +17086,7 @@
 "variant_id":"49449436348554"
 }
 ],
-"updated_at":"2026-12-17T09:13:19-08:00",
+"updated_at":"2026-12-18T08:46:28-08:00",
 "wholesale":false,
 "tags":[
 "Decaf",
@@ -17155,7 +17106,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956908269656",
@@ -17180,14 +17131,14 @@
 "title":"1 lb",
 "price":7.5,
 "grams":454.0,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":7.5,
 "size_class":"home",
 "variant_id":"19630885830744"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17195,7 +17146,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":7.5,
 "min_price":7.5,
 "size_classes":[
@@ -17233,7 +17184,7 @@
 "variant_id":"19894490005592"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17279,7 +17230,7 @@
 "variant_id":"48965077434655"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -17326,7 +17277,7 @@
 "variant_id":"19630886387800"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17340,7 +17291,54 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
+},
+{
+"id":"happymug:1956909219928",
+"supplier":"Happy Mug",
+"supplier_key":"happymug",
+"title":"Brazil Cerrado",
+"url":"https://happymugcoffee.com/products/brazil-cerrado",
+"image":"https://cdn.shopify.com/s/files/1/0045/8548/8472/products/IMG_0334_600x.jpg",
+"country":"Brazil",
+"region":"South America",
+"subregion":null,
+"producer":null,
+"varietals":[],
+"process":"Natural",
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":null,
+"description":"Brazil coffee offers mild notes of fruit and nuts and caramel (this is most apparent in espresso, and less so as drip coffee). This one is natural processed and is only the higher quality 17/18 screensize which is considered more complex and cleaner than the smaller 15/16 screensize. In espresso, I'm noting tastes of cocoa and slight earth, and as coffee it has a slight nuttiness and tobacco. My problem with Brazil…",
+"variants":[
+{
+"title":"1 lb",
+"price":5.67,
+"grams":454.0,
+"available":true,
+"lb":1.0,
+"price_per_lb":5.67,
+"size_class":"home",
+"variant_id":"19630886781016"
+}
+],
+"updated_at":"2026-12-18T11:46:29-05:00",
+"wholesale":false,
+"tags":[
+"Active",
+"Unroasted"
+],
+"first_seen":"2026-12-18",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":5.67,
+"min_price":5.67,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:4815032615000",
@@ -17372,7 +17370,7 @@
 "variant_id":"33479824965720"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17386,7 +17384,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956918493272",
@@ -17418,7 +17416,7 @@
 "variant_id":"19630898643032"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17466,7 +17464,7 @@
 "variant_id":"47551677268255"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Current Green",
@@ -17481,7 +17479,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:4579304669272",
@@ -17513,7 +17511,7 @@
 "variant_id":"32692754874456"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -17528,7 +17526,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:9402344702239",
@@ -17551,16 +17549,16 @@
 "variants":[
 {
 "title":"1 lb",
-"price":6.79,
+"price":6.78,
 "grams":454.0,
 "available":true,
 "lb":1.0,
-"price_per_lb":6.79,
+"price_per_lb":6.78,
 "size_class":"home",
 "variant_id":"49100840698143"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17569,12 +17567,12 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":6.79,
-"min_price":6.79,
+"min_price_per_lb":6.78,
+"min_price":6.78,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956913283160",
@@ -17606,7 +17604,7 @@
 "variant_id":"19630891597912"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17654,7 +17652,7 @@
 "variant_id":"51773394944287"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17668,53 +17666,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
-},
-{
-"id":"happymug:4892485091416",
-"supplier":"Happy Mug",
-"supplier_key":"happymug",
-"title":"Colombia Narino Eduadro Jojoa",
-"url":"https://happymugcoffee.com/products/copy-of-colombia-narino-el-azufral",
-"image":"https://cdn.shopify.com/s/files/1/0045/8548/8472/products/PXL_20210116_042139423_600x.jpg",
-"country":"Colombia",
-"region":"South America",
-"subregion":null,
-"producer":null,
-"varietals":[],
-"process":null,
-"decaf":false,
-"score":null,
-"altitude":null,
-"notes":null,
-"description":"Colombian farmers are really starting to pay attention to quality and discovering that higher quality equals higher prices for their crops. This excelso Colombia is from the southern part of Narino region, high up in the Andes mountains on a volcano known as El Azufral. It was the harvest of just one farmer, Eduardo Jojoa, and is much nicer than your average Colombian coffee. There's no bitterness, earthiness, or…",
-"variants":[
-{
-"title":"1 lb",
-"price":7.3,
-"grams":454.0,
-"available":false,
-"lb":1.0,
-"price_per_lb":7.3,
-"size_class":"home",
-"variant_id":"33673258958936"
-}
-],
-"updated_at":"2026-12-17T12:13:21-05:00",
-"wholesale":false,
-"tags":[
-"Unroasted"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":7.3,
-"min_price":7.3,
-"size_classes":[
-"home"
-],
-"last_in_stock":"2026-12-03"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956919312472",
@@ -17746,7 +17698,7 @@
 "variant_id":"19630899495000"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17760,7 +17712,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10761591423263",
@@ -17792,7 +17744,7 @@
 "variant_id":"53506803695903"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17806,7 +17758,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956907581528",
@@ -17831,14 +17783,14 @@
 "title":"1 lb",
 "price":7.25,
 "grams":454.0,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":7.25,
 "size_class":"home",
 "variant_id":"19630885109848"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17846,13 +17798,13 @@
 "first_seen":"2026-12-05",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":7.25,
 "min_price":7.25,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-16"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10329639977247",
@@ -17879,14 +17831,14 @@
 "title":"1 lb",
 "price":7.19,
 "grams":454.0,
-"available":false,
+"available":true,
 "lb":1.0,
 "price_per_lb":7.19,
 "size_class":"home",
 "variant_id":"51480491622687"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17894,13 +17846,13 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":false,
+"in_stock":true,
 "min_price_per_lb":7.19,
 "min_price":7.19,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-10"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956920950872",
@@ -17932,7 +17884,7 @@
 "variant_id":"19630901100632"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -17978,7 +17930,7 @@
 "variant_id":"20126909694040"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -17993,7 +17945,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956908466264",
@@ -18025,7 +17977,7 @@
 "variant_id":"19630885994584"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -18072,7 +18024,7 @@
 "variant_id":"19630895595608"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18086,7 +18038,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956913348696",
@@ -18118,7 +18070,7 @@
 "variant_id":"19630891696216"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -18133,7 +18085,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956917608536",
@@ -18167,7 +18119,7 @@
 "variant_id":"19630896906328"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18217,7 +18169,7 @@
 "variant_id":"52924652945695"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18231,7 +18183,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10767780413727",
@@ -18263,7 +18215,7 @@
 "variant_id":"53536657834271"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18277,7 +18229,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:2028883902552",
@@ -18311,7 +18263,7 @@
 "variant_id":"20130299052120"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18359,7 +18311,7 @@
 "variant_id":"19630893465688"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18373,7 +18325,55 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
+},
+{
+"id":"happymug:6733921779800",
+"supplier":"Happy Mug",
+"supplier_key":"happymug",
+"title":"Ethiopia Sidama Keramo Natural",
+"url":"https://happymugcoffee.com/products/ethiopia-sidama",
+"image":"https://cdn.shopify.com/s/files/1/0045/8548/8472/products/1663959992258_600x.jpg",
+"country":"Ethiopia",
+"region":"Africa",
+"subregion":null,
+"producer":null,
+"varietals":[
+"Heirloom"
+],
+"process":"Natural",
+"decaf":false,
+"score":null,
+"altitude":null,
+"notes":null,
+"description":"Sidama is a newly recognized coffee growing region in South Ethiopia, down below Yirgacheffe. It's not at all the same as Sidamo which is much farther north in the country. This one is grown by the brothers Asefa and Mulugeta Dukamo who are very careful to only pick the exactly ripe coffee cherries, which mean they have to go back and re-pick the same bushes every day during the harvest season. They won a Cup of…",
+"variants":[
+{
+"title":"1 lb",
+"price":7.72,
+"grams":454.0,
+"available":true,
+"lb":1.0,
+"price_per_lb":7.72,
+"size_class":"home",
+"variant_id":"39577151045720"
+}
+],
+"updated_at":"2026-12-18T11:46:30-05:00",
+"wholesale":false,
+"tags":[
+"Unroasted"
+],
+"first_seen":"2026-12-18",
+"enriched":false,
+"currency":"USD",
+"in_stock":true,
+"min_price_per_lb":7.72,
+"min_price":7.72,
+"size_classes":[
+"home"
+],
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:4677590515800",
@@ -18407,7 +18407,7 @@
 "variant_id":"33119856918616"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18421,7 +18421,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956914495576",
@@ -18455,7 +18455,7 @@
 "variant_id":"19630892843096"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18501,7 +18501,7 @@
 "variant_id":"29915682406488"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18548,7 +18548,7 @@
 "variant_id":"44461843087647"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18562,7 +18562,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:2018466791512",
@@ -18594,7 +18594,7 @@
 "variant_id":"20072324005976"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18608,7 +18608,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956919869528",
@@ -18640,7 +18640,7 @@
 "variant_id":"19630900052056"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18654,7 +18654,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10648916525343",
@@ -18686,7 +18686,7 @@
 "variant_id":"53073436705055"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18734,7 +18734,7 @@
 "variant_id":"39991137402968"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18780,7 +18780,7 @@
 "variant_id":"19630886649944"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18794,7 +18794,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10104334352671",
@@ -18826,7 +18826,7 @@
 "variant_id":"50753219723551"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18872,7 +18872,7 @@
 "variant_id":"19630886682712"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18887,7 +18887,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:7251118686296",
@@ -18919,7 +18919,7 @@
 "variant_id":"40073088204888"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -18965,7 +18965,7 @@
 "variant_id":"49993586540831"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -18980,7 +18980,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10586186219807",
@@ -19012,7 +19012,7 @@
 "variant_id":"52808005910815"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19026,7 +19026,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10511163228447",
@@ -19061,7 +19061,7 @@
 "variant_id":"52556275187999"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19107,7 +19107,7 @@
 "variant_id":"52838999556383"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19121,7 +19121,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956913578072",
@@ -19153,7 +19153,7 @@
 "variant_id":"19630891925592"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19167,7 +19167,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10760955822367",
@@ -19199,7 +19199,7 @@
 "variant_id":"53504296452383"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -19214,7 +19214,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10445677396255",
@@ -19248,7 +19248,7 @@
 "variant_id":"51823882010911"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19262,7 +19262,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:8029450666271",
@@ -19294,7 +19294,7 @@
 "variant_id":"44119897899295"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19309,7 +19309,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:4405450702936",
@@ -19341,7 +19341,7 @@
 "variant_id":"31857227104344"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19355,7 +19355,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956729454680",
@@ -19387,7 +19387,7 @@
 "variant_id":"19894452093016"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19401,7 +19401,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:9272717345055",
@@ -19433,7 +19433,7 @@
 "variant_id":"48721411375391"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19447,7 +19447,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10667153424671",
@@ -19479,7 +19479,7 @@
 "variant_id":"53169520935199"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19494,7 +19494,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956908367960",
@@ -19519,16 +19519,16 @@
 "variants":[
 {
 "title":"1 lb",
-"price":6.85,
+"price":6.95,
 "grams":454.0,
 "available":true,
 "lb":1.0,
-"price_per_lb":6.85,
+"price_per_lb":6.95,
 "size_class":"home",
 "variant_id":"19630885929048"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Active",
@@ -19538,12 +19538,12 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":6.85,
-"min_price":6.85,
+"min_price_per_lb":6.95,
+"min_price":6.95,
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10761506652447",
@@ -19575,7 +19575,7 @@
 "variant_id":"53506266431775"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19590,7 +19590,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10593563935007",
@@ -19622,7 +19622,7 @@
 "variant_id":"52835258368287"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19637,7 +19637,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:10120735031583",
@@ -19669,7 +19669,7 @@
 "variant_id":"50818373091615"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19684,7 +19684,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956914135128",
@@ -19716,7 +19716,7 @@
 "variant_id":"19630892482648"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Archive",
@@ -19731,7 +19731,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956908925016",
@@ -19763,7 +19763,7 @@
 "variant_id":"19630886486104"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19777,7 +19777,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"happymug:1956920262744",
@@ -19804,14 +19804,14 @@
 "title":"1 lb",
 "price":6.85,
 "grams":454.0,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":6.85,
 "size_class":"home",
 "variant_id":"19630900412504"
 }
 ],
-"updated_at":"2026-12-17T12:13:21-05:00",
+"updated_at":"2026-12-18T11:46:30-05:00",
 "wholesale":false,
 "tags":[
 "Unroasted"
@@ -19819,7 +19819,7 @@
 "first_seen":"2026-11-17",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":6.85,
 "min_price":6.85,
 "size_classes":[
@@ -19859,7 +19859,7 @@
 "variant_id":"47835100021023"
 }
 ],
-"updated_at":"2026-12-17T12:13:20-05:00",
+"updated_at":"2026-12-18T11:46:29-05:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -19871,7 +19871,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"prodigal:9585353523439",
@@ -19925,7 +19925,7 @@
 "variant_id":"50582921838831"
 }
 ],
-"updated_at":"2026-12-17T10:13:19-07:00",
+"updated_at":"2026-12-18T09:46:28-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -19940,7 +19940,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"prodigal:9665591738607",
@@ -19984,7 +19984,7 @@
 "variant_id":"50972249260271"
 }
 ],
-"updated_at":"2026-12-17T10:13:19-07:00",
+"updated_at":"2026-12-18T09:46:28-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20053,7 +20053,7 @@
 "variant_id":"49569965474031"
 }
 ],
-"updated_at":"2026-12-17T10:13:19-07:00",
+"updated_at":"2026-12-18T09:46:28-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20068,7 +20068,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"prodigal:9820380692719",
@@ -20102,7 +20102,7 @@
 "variant_id":"51496790032623"
 }
 ],
-"updated_at":"2026-12-17T10:13:19-07:00",
+"updated_at":"2026-12-18T09:46:28-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20116,7 +20116,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"prodigal:9627377303791",
@@ -20170,7 +20170,7 @@
 "variant_id":"50777050448111"
 }
 ],
-"updated_at":"2026-12-17T10:13:19-07:00",
+"updated_at":"2026-12-18T09:46:28-07:00",
 "wholesale":false,
 "tags":[
 "green"
@@ -20185,7 +20185,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15412487356566",
@@ -20269,7 +20269,7 @@
 "variant_id":"67724931465366"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20284,7 +20284,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15407587426454",
@@ -20368,7 +20368,7 @@
 "variant_id":"67703370875030"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20383,7 +20383,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8665502810262",
@@ -20475,7 +20475,7 @@
 "variant_id":"46423110680726"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20491,7 +20491,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8665504252054",
@@ -20526,7 +20526,7 @@
 "title":"2 LB",
 "price":17.6,
 "grams":907.184,
-"available":true,
+"available":false,
 "lb":2.0,
 "price_per_lb":8.8,
 "size_class":"home",
@@ -20536,7 +20536,7 @@
 "title":"5 LB",
 "price":42.5,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":8.5,
 "size_class":"home",
@@ -20546,7 +20546,7 @@
 "title":"10 LB",
 "price":82.0,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":8.2,
 "size_class":"box",
@@ -20583,7 +20583,7 @@
 "variant_id":"46423116087446"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20592,14 +20592,14 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":8.2,
+"min_price_per_lb":8.95,
 "min_price":8.95,
 "size_classes":[
 "home",
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585662102",
@@ -20643,7 +20643,7 @@
 "variant_id":"67693828997270"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM holiday gifting",
@@ -20659,7 +20659,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585596566",
@@ -20745,7 +20745,7 @@
 "variant_id":"67688144142486"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20760,7 +20760,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15414832234646",
@@ -20856,9 +20856,10 @@
 "variant_id":"67742004969622"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
+"SM green staff",
 "Store_default"
 ],
 "first_seen":"2026-12-13",
@@ -20872,7 +20873,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413651701910",
@@ -20958,7 +20959,7 @@
 "variant_id":"67740077981846"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -20973,7 +20974,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15414832332950",
@@ -21017,7 +21018,7 @@
 "variant_id":"67751175815318"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -21031,7 +21032,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15398462914710",
@@ -21115,7 +21116,7 @@
 "variant_id":"67666054906006"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21130,7 +21131,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15394756395158",
@@ -21222,7 +21223,7 @@
 "variant_id":"67633121820822"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21238,7 +21239,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413651767446",
@@ -21332,7 +21333,7 @@
 "variant_id":"67742975459478"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21348,7 +21349,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8695247470742",
@@ -21440,7 +21441,7 @@
 "variant_id":"46565090295958"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21456,7 +21457,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8690701402262",
@@ -21548,7 +21549,7 @@
 "variant_id":"46548219854998"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21564,7 +21565,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15398462881942",
@@ -21659,7 +21660,7 @@
 "variant_id":"67665923211414"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21675,7 +21676,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15412487422102",
@@ -21767,7 +21768,7 @@
 "variant_id":"67724937920662"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21783,7 +21784,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585563798",
@@ -21867,7 +21868,7 @@
 "variant_id":"67688145223830"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -21882,7 +21883,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15407587459222",
@@ -21966,7 +21967,7 @@
 "variant_id":"67698515640470"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -21982,7 +21983,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15403819991190",
@@ -22066,7 +22067,7 @@
 "variant_id":"67682207334550"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22081,7 +22082,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413651669142",
@@ -22175,9 +22176,10 @@
 "variant_id":"67751189414038"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
+"SM green staff",
 "Store_default"
 ],
 "first_seen":"2026-12-17",
@@ -22191,7 +22193,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413651734678",
@@ -22285,7 +22287,7 @@
 "variant_id":"67740438560918"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22301,7 +22303,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8698272514198",
@@ -22333,7 +22335,7 @@
 "variant_id":"50517130576022"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22441,7 +22443,7 @@
 "variant_id":"67651797713046"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -22458,7 +22460,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8687894102166",
@@ -22552,7 +22554,7 @@
 "variant_id":"67633059987606"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22568,7 +22570,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8696575623318",
@@ -22660,7 +22662,7 @@
 "variant_id":"46558890066070"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22770,7 +22772,7 @@
 "variant_id":"46530071134358"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -22786,7 +22788,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8687894134934",
@@ -22797,12 +22799,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-ethiopia-coffee-guji-uraga-8_1_600x.jpg",
 "country":"Ethiopia",
 "region":"Africa",
-"subregion":null,
+"subregion":"Raro Boda, Uraga, Guji",
 "producer":null,
-"varietals":[],
-"process":"Honey",
+"varietals":[
+"Heirloom"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":92.5,
 "altitude":null,
 "notes":null,
 "description":"Light and bright coffee, tea-like and aromatic. It pulls out delicate sweetness and mouth cleansing acidity, with notes Earl Grey, jasmine, lemongrass, basil, simple syrup, honey and limeade. City to City+.",
@@ -22878,7 +22882,7 @@
 "variant_id":"46530079162518"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -22895,7 +22899,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8678017433750",
@@ -22967,7 +22971,7 @@
 "variant_id":"46498393653398"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -22982,7 +22986,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8672908902550",
@@ -23076,7 +23080,7 @@
 "variant_id":"46549893742742"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM holiday gifting",
@@ -23093,7 +23097,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15412487454870",
@@ -23188,7 +23192,7 @@
 "variant_id":"67724934414486"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -23205,7 +23209,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15394756427926",
@@ -23233,7 +23237,7 @@
 "title":"1 LB",
 "price":9.85,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":9.85,
 "size_class":"home",
@@ -23243,7 +23247,7 @@
 "title":"2 LB",
 "price":19.4,
 "grams":907.184,
-"available":true,
+"available":false,
 "lb":2.0,
 "price_per_lb":9.7,
 "size_class":"home",
@@ -23253,7 +23257,7 @@
 "title":"5 LB",
 "price":47.0,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":9.4,
 "size_class":"home",
@@ -23263,14 +23267,14 @@
 "title":"10 LB",
 "price":91.0,
 "grams":4535.92,
-"available":true,
+"available":false,
 "lb":10.0,
 "price_per_lb":9.1,
 "size_class":"box",
 "variant_id":"67633021681814"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23278,7 +23282,7 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":9.1,
 "min_price":9.85,
 "size_classes":[
@@ -23377,7 +23381,7 @@
 "variant_id":"46556994535574"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23393,7 +23397,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8672908804246",
@@ -23404,12 +23408,14 @@
 "image":"https://cdn.shopify.com/s/files/1/0703/1518/0182/files/sweet-marias-guatemala-acatenango-san-diego-buena-vista-3_4_600x.jpg",
 "country":"Guatemala",
 "region":"Central America",
-"subregion":null,
+"subregion":"El Socorro, Acatenango",
 "producer":null,
-"varietals":[],
-"process":null,
+"varietals":[
+"Heirloom"
+],
+"process":"Washed",
 "decaf":false,
-"score":null,
+"score":88.7,
 "altitude":null,
 "notes":null,
 "description":"Delicate flavors, transparent sweetness and aromatic top notes are elegant and refined. Great \"Java\" character, tea-like, lemon, coriander, rose hips, with bracing acidity that suits the light bodied cup. City to City+.",
@@ -23485,7 +23491,7 @@
 "variant_id":"46551181066390"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23501,7 +23507,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15412487389334",
@@ -23586,7 +23592,7 @@
 "variant_id":"67727192391830"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23601,7 +23607,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8695247503510",
@@ -23683,7 +23689,7 @@
 "variant_id":"46563520577686"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23698,7 +23704,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15398462816406",
@@ -23762,7 +23768,7 @@
 "variant_id":"67665911775382"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -23777,7 +23783,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8694618980502",
@@ -23869,7 +23875,7 @@
 "variant_id":"46565078794390"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -23885,7 +23891,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15396912693398",
@@ -23980,7 +23986,7 @@
 "variant_id":"67651787292822"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -23997,7 +24003,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15396912660630",
@@ -24093,7 +24099,7 @@
 "variant_id":"67651800858774"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24109,7 +24115,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8694618816662",
@@ -24205,7 +24211,7 @@
 "variant_id":"46549898821782"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24221,7 +24227,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8694618849430",
@@ -24307,7 +24313,7 @@
 "variant_id":"67633127489686"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24322,7 +24328,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8694664593558",
@@ -24356,7 +24362,7 @@
 "variant_id":"46558877876374"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24370,7 +24376,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585694870",
@@ -24452,7 +24458,7 @@
 "variant_id":"67689895657622"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24467,7 +24473,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8652530352278",
@@ -24511,7 +24517,7 @@
 "variant_id":"67690044358806"
 }
 ],
-"updated_at":"2026-12-17T09:13:01-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24525,7 +24531,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:10314325295254",
@@ -24567,7 +24573,7 @@
 "variant_id":"67570543558806"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24581,7 +24587,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15398462849174",
@@ -24645,7 +24651,7 @@
 "variant_id":"67665925013654"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -24660,7 +24666,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585629334",
@@ -24754,7 +24760,7 @@
 "variant_id":"67688124481686"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24770,7 +24776,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8690701729942",
@@ -24862,7 +24868,7 @@
 "variant_id":"67572239073430"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24878,7 +24884,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15394756362390",
@@ -24972,7 +24978,7 @@
 "variant_id":"67633114677398"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -24988,7 +24994,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8690701697174",
@@ -25060,7 +25066,7 @@
 "variant_id":"46536590819478"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25075,7 +25081,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413651636374",
@@ -25169,7 +25175,7 @@
 "variant_id":"67740113141910"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25185,7 +25191,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15393089552534",
@@ -25279,7 +25285,7 @@
 "variant_id":"67586215248022"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -25293,7 +25299,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15413657338006",
@@ -25387,7 +25393,7 @@
 "variant_id":"67751159595158"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25403,7 +25409,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:10314325229718",
@@ -25485,7 +25491,7 @@
 "variant_id":"67568584589462"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -25501,7 +25507,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8683006427286",
@@ -25565,7 +25571,7 @@
 "variant_id":"46535580516502"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -25674,7 +25680,7 @@
 "variant_id":"46551184408726"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25690,7 +25696,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8683006361750",
@@ -25784,7 +25790,7 @@
 "variant_id":"46532620157078"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25800,7 +25806,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15405585727638",
@@ -25869,7 +25875,7 @@
 "title":"20 LB",
 "price":166.0,
 "grams":9071.84,
-"available":true,
+"available":false,
 "lb":20.0,
 "price_per_lb":8.3,
 "size_class":"box",
@@ -25886,7 +25892,7 @@
 "variant_id":"67690004611222"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -25895,13 +25901,13 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":8.3,
+"min_price_per_lb":8.6,
 "min_price":9.35,
 "size_classes":[
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15406810300566",
@@ -25933,7 +25939,7 @@
 "variant_id":"67688035156118"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-19",
@@ -25945,7 +25951,7 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15407608758422",
@@ -25977,7 +25983,7 @@
 "variant_id":"67694169129110"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-21",
@@ -25989,7 +25995,7 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8624852041878",
@@ -26021,7 +26027,7 @@
 "variant_id":"46282405183638"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting",
@@ -26034,7 +26040,7 @@
 "min_price_per_lb":null,
 "min_price":33.5,
 "size_classes":[],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600547524758",
@@ -26076,7 +26082,7 @@
 "variant_id":"46204781002902"
 }
 ],
-"updated_at":"2026-12-17T09:13:02-08:00",
+"updated_at":"2026-12-18T08:46:14-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26091,7 +26097,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8624880189590",
@@ -26123,7 +26129,7 @@
 "variant_id":"46282513809558"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting",
@@ -26136,7 +26142,7 @@
 "min_price_per_lb":null,
 "min_price":35.5,
 "size_classes":[],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600554864790",
@@ -26178,7 +26184,7 @@
 "variant_id":"46204805644438"
 }
 ],
-"updated_at":"2026-12-17T09:13:01-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -26191,7 +26197,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8626310545558",
@@ -26223,7 +26229,7 @@
 "variant_id":"46287401549974"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-12-05",
@@ -26233,7 +26239,7 @@
 "min_price_per_lb":null,
 "min_price":57.85,
 "size_classes":[],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15408201007254",
@@ -26267,7 +26273,7 @@
 "variant_id":"67698487820438"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26313,7 +26319,7 @@
 "variant_id":"46205124575382"
 }
 ],
-"updated_at":"2026-12-17T09:13:01-08:00",
+"updated_at":"2026-12-18T08:46:14-08:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -26325,7 +26331,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600547426454",
@@ -26367,7 +26373,7 @@
 "variant_id":"46204780839062"
 }
 ],
-"updated_at":"2026-12-17T09:13:02-08:00",
+"updated_at":"2026-12-18T08:46:14-08:00",
 "wholesale":false,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -26384,7 +26390,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600785059990",
@@ -26416,7 +26422,7 @@
 "variant_id":"46205128605846"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "SM holiday gifting"
@@ -26430,7 +26436,7 @@
 "size_classes":[
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15394756329622",
@@ -26494,7 +26500,7 @@
 "variant_id":"67633144791190"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -26509,7 +26515,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15393089486998",
@@ -26601,7 +26607,7 @@
 "variant_id":"67586792882326"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26617,7 +26623,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15403819827350",
@@ -26711,7 +26717,7 @@
 "variant_id":"67678590304406"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26727,7 +26733,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:15393670561942",
@@ -26819,7 +26825,7 @@
 "variant_id":"67599925379222"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -26835,7 +26841,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600556994710",
@@ -26927,7 +26933,7 @@
 "variant_id":"46204810133654"
 }
 ],
-"updated_at":"2026-12-17T09:13:02-08:00",
+"updated_at":"2026-12-18T08:46:14-08:00",
 "wholesale":true,
 "tags":[
 "SM holiday gifting",
@@ -26944,7 +26950,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600546017430",
@@ -27036,7 +27042,7 @@
 "variant_id":"46566697238678"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27054,7 +27060,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600545951894",
@@ -27146,7 +27152,7 @@
 "variant_id":"46204775301270"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -27163,7 +27169,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8687613673622",
@@ -27255,7 +27261,7 @@
 "variant_id":"46529702625430"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27272,7 +27278,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600545919126",
@@ -27366,7 +27372,7 @@
 "variant_id":"46567030423702"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -27383,7 +27389,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8652518686870",
@@ -27477,7 +27483,7 @@
 "variant_id":"46538089824406"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -27491,7 +27497,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600545886358",
@@ -27585,7 +27591,7 @@
 "variant_id":"46204774842518"
 }
 ],
-"updated_at":"2026-12-17T09:13:02-08:00",
+"updated_at":"2026-12-18T08:46:14-08:00",
 "wholesale":true,
 "tags":[
 "Store_coffee_shrub_store_view",
@@ -27603,7 +27609,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8600752586902",
@@ -27699,7 +27705,7 @@
 "variant_id":"67679311528086"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27716,7 +27722,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8681869901974",
@@ -27748,7 +27754,7 @@
 "variant_id":"46558875353238"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -27762,7 +27768,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8681869672598",
@@ -27854,7 +27860,7 @@
 "variant_id":"67572126122134"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "SM green staff",
@@ -27871,7 +27877,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8681869770902",
@@ -27965,7 +27971,7 @@
 "variant_id":"67651792601238"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -27981,7 +27987,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8687613739158",
@@ -28043,7 +28049,7 @@
 "variant_id":"46535641923734"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28058,7 +28064,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8693701640342",
@@ -28150,7 +28156,7 @@
 "variant_id":"46548228800662"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28166,7 +28172,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8693701673110",
@@ -28260,7 +28266,7 @@
 "variant_id":"67657065496726"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28276,7 +28282,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"sweetmarias:8687613771926",
@@ -28330,7 +28336,7 @@
 "variant_id":"67673447694486"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":false,
 "tags":[
 "Store_default"
@@ -28438,7 +28444,7 @@
 "variant_id":"67600223961238"
 }
 ],
-"updated_at":"2026-12-17T09:13:00-08:00",
+"updated_at":"2026-12-18T08:46:13-08:00",
 "wholesale":true,
 "tags":[
 "Store_default"
@@ -28454,7 +28460,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7824747135065",
@@ -28529,7 +28535,7 @@
 "variant_id":"41969779605593"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -28555,7 +28561,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9521388847193",
@@ -28629,7 +28635,7 @@
 "variant_id":"47347318849625"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -28655,7 +28661,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9723978940505",
@@ -28717,7 +28723,7 @@
 "variant_id":"47908141203545"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -28738,7 +28744,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7473598464089",
@@ -28822,7 +28828,7 @@
 "variant_id":"41855664881753"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -28845,7 +28851,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8082626150489",
@@ -28927,7 +28933,7 @@
 "variant_id":"42850128167001"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -28953,7 +28959,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8084384415833",
@@ -29025,7 +29031,7 @@
 "variant_id":"42858258071641"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29050,7 +29056,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7906096775257",
@@ -29134,7 +29140,7 @@
 "variant_id":"42140534374489"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29160,7 +29166,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7557354455129",
@@ -29234,7 +29240,7 @@
 "variant_id":"41100813074521"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29260,7 +29266,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7957883060313",
@@ -29344,7 +29350,7 @@
 "variant_id":"42358809755737"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29370,7 +29376,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9736352989273",
@@ -29412,7 +29418,7 @@
 "variant_id":"47953282334809"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Almonds",
@@ -29437,7 +29443,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9731101392985",
@@ -29481,7 +29487,7 @@
 "variant_id":"47927437394009"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -29506,7 +29512,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9731249438809",
@@ -29550,7 +29556,7 @@
 "variant_id":"47927952932953"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -29575,7 +29581,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9736288272473",
@@ -29619,7 +29625,7 @@
 "variant_id":"47951803940953"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Apricot",
@@ -29644,7 +29650,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7906102542425",
@@ -29726,7 +29732,7 @@
 "variant_id":"42140545876057"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29752,7 +29758,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8062464000089",
@@ -29838,7 +29844,7 @@
 "variant_id":"42793507061849"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29864,7 +29870,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7298605842521",
@@ -29949,7 +29955,7 @@
 "variant_id":"41855632474201"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -29974,7 +29980,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8106177429593",
@@ -30060,7 +30066,7 @@
 "variant_id":"42923047125081"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30086,7 +30092,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7349182791769",
@@ -30161,7 +30167,7 @@
 "variant_id":"40581381750873"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30187,7 +30193,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7223874912345",
@@ -30269,7 +30275,7 @@
 "variant_id":"42469074337881"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30293,7 +30299,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8119917576281",
@@ -30369,7 +30375,7 @@
 "variant_id":"42975758745689"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30395,7 +30401,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7497529819225",
@@ -30477,7 +30483,7 @@
 "variant_id":"41855703482457"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -30502,7 +30508,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7605495562329",
@@ -30584,7 +30590,7 @@
 "variant_id":"41855703679065"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -30606,7 +30612,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8001396375641",
@@ -30688,7 +30694,7 @@
 "variant_id":"42545199448153"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -30714,7 +30720,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7808163381337",
@@ -30798,7 +30804,7 @@
 "variant_id":"41912356470873"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -30824,7 +30830,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7291883454553",
@@ -30906,7 +30912,7 @@
 "variant_id":"41855707775065"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -30932,7 +30938,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7544520999001",
@@ -31014,7 +31020,7 @@
 "variant_id":"41855709085785"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31040,7 +31046,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7395838296153",
@@ -31122,7 +31128,7 @@
 "variant_id":"41855710691417"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31148,7 +31154,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8003119284313",
@@ -31175,7 +31181,7 @@
 "title":"1 lb - $14.69/lb",
 "price":14.69,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":14.69,
 "size_class":"home",
@@ -31185,7 +31191,7 @@
 "title":"3 lbs - $14.54/lb",
 "price":43.62,
 "grams":1360.7759999999998,
-"available":true,
+"available":false,
 "lb":3.0,
 "price_per_lb":14.54,
 "size_class":"home",
@@ -31222,7 +31228,7 @@
 "variant_id":"42554471252057"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31241,8 +31247,8 @@
 "first_seen":"2026-11-02",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
-"min_price_per_lb":14.54,
+"in_stock":false,
+"min_price_per_lb":14.09,
 "min_price":14.69,
 "size_classes":[
 "home",
@@ -31322,7 +31328,7 @@
 "variant_id":"44257192673369"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31348,7 +31354,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7346256183385",
@@ -31430,7 +31436,7 @@
 "variant_id":"41855716819033"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31456,7 +31462,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7697224925273",
@@ -31538,7 +31544,7 @@
 "variant_id":"41855725207641"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31564,7 +31570,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7785307504729",
@@ -31642,14 +31648,14 @@
 "title":"50 lbs - $9.00/lb",
 "price":450.0,
 "grams":22679.6,
-"available":true,
+"available":false,
 "lb":50.0,
 "price_per_lb":9.0,
 "size_class":"box",
 "variant_id":"41855771443289"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31669,13 +31675,13 @@
 "enriched":false,
 "currency":"USD",
 "in_stock":true,
-"min_price_per_lb":9.0,
+"min_price_per_lb":9.15,
 "min_price":9.75,
 "size_classes":[
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8184883544153",
@@ -31749,7 +31755,7 @@
 "variant_id":"43200430473305"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31775,7 +31781,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7229400481881",
@@ -31849,7 +31855,7 @@
 "variant_id":"40397557792857"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31959,7 +31965,7 @@
 "variant_id":"43592663269465"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -31985,7 +31991,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7785653469273",
@@ -32069,7 +32075,7 @@
 "variant_id":"41855933972569"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32095,7 +32101,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9810231885913",
@@ -32147,7 +32153,7 @@
 "variant_id":"48223838797913"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Brown Spices",
@@ -32170,7 +32176,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8396881199193",
@@ -32224,7 +32230,7 @@
 "variant_id":"44959991365721"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32249,7 +32255,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9514894131289",
@@ -32293,7 +32299,7 @@
 "variant_id":"47326356406361"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32318,7 +32324,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9514891149401",
@@ -32362,7 +32368,7 @@
 "variant_id":"47326339530841"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32386,7 +32392,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7937299906649",
@@ -32458,7 +32464,7 @@
 "variant_id":"42269696884825"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -32484,7 +32490,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8014058455129",
@@ -32568,7 +32574,7 @@
 "variant_id":"42612113768537"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32665,7 +32671,7 @@
 "variant_id":"43029814640729"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32691,7 +32697,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8135086342233",
@@ -32765,7 +32771,7 @@
 "variant_id":"43030598287449"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -32791,7 +32797,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8126376411225",
@@ -32865,7 +32871,7 @@
 "variant_id":"42997312847961"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -32891,7 +32897,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7944497102937",
@@ -32973,7 +32979,7 @@
 "variant_id":"42299392163929"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -32999,7 +33005,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7812841078873",
@@ -33026,7 +33032,7 @@
 "title":"1 lb - $15.49/lb",
 "price":15.49,
 "grams":453.592,
-"available":true,
+"available":false,
 "lb":1.0,
 "price_per_lb":15.49,
 "size_class":"home",
@@ -33036,7 +33042,7 @@
 "title":"3 lbs - $15.34/lb",
 "price":46.02,
 "grams":1360.7759999999998,
-"available":true,
+"available":false,
 "lb":3.0,
 "price_per_lb":15.34,
 "size_class":"home",
@@ -33046,14 +33052,14 @@
 "title":"5 lbs - $15.19/lb",
 "price":75.95,
 "grams":2267.96,
-"available":true,
+"available":false,
 "lb":5.0,
 "price_per_lb":15.19,
 "size_class":"home",
 "variant_id":"41929099051097"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33072,7 +33078,7 @@
 "first_seen":"2026-11-05",
 "enriched":false,
 "currency":"USD",
-"in_stock":true,
+"in_stock":false,
 "min_price_per_lb":15.19,
 "min_price":15.49,
 "size_classes":[
@@ -33152,7 +33158,7 @@
 "variant_id":"43255649665113"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33178,7 +33184,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7557336858713",
@@ -33260,7 +33266,7 @@
 "variant_id":"41855816269913"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33286,7 +33292,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:9636267491417",
@@ -33340,7 +33346,7 @@
 "variant_id":"47612257370201"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Americas",
@@ -33365,7 +33371,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7473498947673",
@@ -33447,7 +33453,7 @@
 "variant_id":"41855822889049"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Complex",
@@ -33470,7 +33476,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7697218043993",
@@ -33552,7 +33558,7 @@
 "variant_id":"41855834751065"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Africa",
@@ -33578,7 +33584,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:7168227521",
@@ -33660,7 +33666,7 @@
 "variant_id":"41855853953113"
 }
 ],
-"updated_at":"2026-12-17T12:13:17-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Balanced",
@@ -33683,7 +33689,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8212454965337",
@@ -33765,7 +33771,7 @@
 "variant_id":"43289102286937"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Blends",
@@ -33788,7 +33794,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"captainscoffee:8250730545241",
@@ -33870,7 +33876,7 @@
 "variant_id":"43441027448921"
 }
 ],
-"updated_at":"2026-12-17T12:13:16-05:00",
+"updated_at":"2026-12-18T11:46:26-05:00",
 "wholesale":false,
 "tags":[
 "Blends",
@@ -33896,7 +33902,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664408265",
@@ -33962,7 +33968,7 @@
 "variant_id":"29130657353"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -33977,7 +33983,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664406665",
@@ -34049,7 +34055,7 @@
 "variant_id":"42835119079513"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34065,7 +34071,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664835209",
@@ -34147,7 +34153,7 @@
 "variant_id":"4171413159964"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34162,7 +34168,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8167494778969",
@@ -34246,7 +34252,7 @@
 "variant_id":"43146582851673"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[],
 "first_seen":"2026-11-02",
@@ -34259,7 +34265,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:7806946508889",
@@ -34331,7 +34337,7 @@
 "variant_id":"42839538204761"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34347,7 +34353,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664834185",
@@ -34411,7 +34417,7 @@
 "variant_id":"29133544521"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34426,7 +34432,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664407369",
@@ -34490,7 +34496,7 @@
 "variant_id":"29130651529"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34505,7 +34511,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664832393",
@@ -34569,7 +34575,7 @@
 "variant_id":"29133533321"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34584,7 +34590,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664832137",
@@ -34646,7 +34652,7 @@
 "variant_id":"29133532681"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34661,7 +34667,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664833609",
@@ -34723,7 +34729,7 @@
 "variant_id":"29133542985"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34738,7 +34744,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8267177787481",
@@ -34800,7 +34806,7 @@
 "variant_id":"43590423904345"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34815,7 +34821,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8267232215129",
@@ -34877,7 +34883,7 @@
 "variant_id":"43590827311193"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34892,7 +34898,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8267235524697",
@@ -34954,7 +34960,7 @@
 "variant_id":"43590851297369"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -34969,7 +34975,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664834377",
@@ -35041,7 +35047,7 @@
 "variant_id":"41787226390617"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35056,7 +35062,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:1532168732761",
@@ -35118,7 +35124,7 @@
 "variant_id":"13929958801497"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35133,7 +35139,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:7781420236889",
@@ -35195,7 +35201,7 @@
 "variant_id":"41843214876761"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35210,7 +35216,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664407689",
@@ -35272,7 +35278,7 @@
 "variant_id":"29130655881"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35287,7 +35293,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664832265",
@@ -35349,7 +35355,7 @@
 "variant_id":"29133533065"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35364,7 +35370,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8664836233",
@@ -35430,7 +35436,7 @@
 "variant_id":"29133556297"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35445,7 +35451,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:7089608228953",
@@ -35517,7 +35523,7 @@
 "variant_id":"40040358674521"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35533,7 +35539,7 @@
 "box",
 "bag"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8023762796633",
@@ -35595,7 +35601,7 @@
 "variant_id":"42652135227481"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35610,7 +35616,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 },
 {
 "id":"thetaridge:8276869251161",
@@ -35674,7 +35680,7 @@
 "variant_id":"43635133481049"
 }
 ],
-"updated_at":"2026-12-17T12:13:18-05:00",
+"updated_at":"2026-12-18T11:46:27-05:00",
 "wholesale":false,
 "tags":[
 "woo_import_1"
@@ -35689,7 +35695,7 @@
 "home",
 "box"
 ],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2026-12-18"
 }
 ]
 }
