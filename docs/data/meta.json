@@ -1,18 +1,18 @@
 {
-"generated_at":"2026-12-21T20:14:00+00:00",
-"count":467,
-"in_stock":412,
-"new_today":4,
+"generated_at":"2026-12-22T17:58:15+00:00",
+"count":466,
+"in_stock":410,
+"new_today":0,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
-"count":97,
+"count":96,
 "in_stock":89,
-"with_score":228,
+"with_score":181,
 "error":null,
-"seconds":37.9,
-"scraped":485
+"seconds":38.3,
+"scraped":484
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
@@ -21,7 +21,7 @@
 "in_stock":30,
 "with_score":0,
 "error":null,
-"seconds":0.6,
+"seconds":0.9,
 "scraped":34
 },
 "coffeebeancorral":{
@@ -31,7 +31,7 @@
 "in_stock":34,
 "with_score":1,
 "error":null,
-"seconds":0.8,
+"seconds":1.0,
 "scraped":86
 },
 "captainscoffee":{
@@ -41,7 +41,7 @@
 "in_stock":52,
 "with_score":0,
 "error":null,
-"seconds":1.7,
+"seconds":2.6,
 "scraped":354
 },
 "thetaridge":{
@@ -51,7 +51,7 @@
 "in_stock":23,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.4,
 "scraped":29
 },
 "prodigal":{
@@ -71,17 +71,17 @@
 "in_stock":46,
 "with_score":0,
 "error":null,
-"seconds":0.6,
+"seconds":0.5,
 "scraped":48
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
 "count":54,
-"in_stock":40,
+"in_stock":38,
 "with_score":0,
 "error":null,
-"seconds":4.5,
+"seconds":5.4,
 "scraped":673
 },
 "greenbeanery":{
@@ -91,18 +91,18 @@
 "in_stock":32,
 "with_score":13,
 "error":null,
-"seconds":4.1,
+"seconds":5.0,
 "scraped":37
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
 "count":78,
-"in_stock":62,
+"in_stock":0,
 "with_score":0,
-"error":null,
-"seconds":37.0,
-"scraped":160
+"error":"ReadTimeout: HTTPSConnectionPool(host='burmancoffee.com', port=443): Read timed out. (read timeout=20)",
+"seconds":63.2,
+"stale":true
 }
 },
 "size_labels":{
