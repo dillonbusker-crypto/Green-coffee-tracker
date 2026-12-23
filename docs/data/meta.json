@@ -1,58 +1,58 @@
 {
-"generated_at":"2026-12-22T17:58:15+00:00",
-"count":466,
-"in_stock":410,
-"new_today":0,
+"generated_at":"2026-12-23T17:54:06+00:00",
+"count":468,
+"in_stock":422,
+"new_today":17,
 "suppliers":{
 "sweetmarias":{
 "name":"Sweet Maria's",
 "ships_from":"US",
-"count":96,
-"in_stock":89,
-"with_score":181,
+"count":88,
+"in_stock":86,
+"with_score":218,
 "error":null,
-"seconds":38.3,
-"scraped":484
+"seconds":34.2,
+"scraped":476
 },
 "bodhileaf":{
 "name":"Bodhi Leaf",
 "ships_from":"US",
-"count":34,
+"count":31,
 "in_stock":30,
 "with_score":0,
 "error":null,
-"seconds":0.9,
-"scraped":34
+"seconds":0.8,
+"scraped":31
 },
 "coffeebeancorral":{
 "name":"Coffee Bean Corral",
 "ships_from":"US",
-"count":39,
-"in_stock":34,
+"count":42,
+"in_stock":36,
 "with_score":1,
 "error":null,
-"seconds":1.0,
-"scraped":86
+"seconds":0.9,
+"scraped":88
 },
 "captainscoffee":{
 "name":"The Captain's Coffee",
 "ships_from":"US",
-"count":56,
-"in_stock":52,
+"count":57,
+"in_stock":54,
 "with_score":0,
 "error":null,
-"seconds":2.6,
-"scraped":354
+"seconds":2.2,
+"scraped":355
 },
 "thetaridge":{
 "name":"Theta Ridge Coffee",
 "ships_from":"US",
-"count":23,
-"in_stock":23,
+"count":26,
+"in_stock":26,
 "with_score":0,
 "error":null,
-"seconds":0.4,
-"scraped":29
+"seconds":0.5,
+"scraped":32
 },
 "prodigal":{
 "name":"Prodigal Coffee",
@@ -61,7 +61,7 @@
 "in_stock":4,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.6,
 "scraped":5
 },
 "hacea":{
@@ -71,18 +71,18 @@
 "in_stock":46,
 "with_score":0,
 "error":null,
-"seconds":0.5,
+"seconds":0.7,
 "scraped":48
 },
 "happymug":{
 "name":"Happy Mug",
 "ships_from":"US",
-"count":54,
-"in_stock":38,
+"count":55,
+"in_stock":40,
 "with_score":0,
 "error":null,
-"seconds":5.4,
-"scraped":673
+"seconds":4.3,
+"scraped":674
 },
 "greenbeanery":{
 "name":"Green Beanery",
@@ -91,18 +91,18 @@
 "in_stock":32,
 "with_score":13,
 "error":null,
-"seconds":5.0,
+"seconds":4.6,
 "scraped":37
 },
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":78,
-"in_stock":0,
+"count":83,
+"in_stock":68,
 "with_score":0,
-"error":"ReadTimeout: HTTPSConnectionPool(host='burmancoffee.com', port=443): Read timed out. (read timeout=20)",
-"seconds":63.2,
-"stale":true
+"error":null,
+"seconds":45.5,
+"scraped":165
 }
 },
 "size_labels":{
