@@ -1,6 +1,6 @@
 {
-"generated_at":"2026-12-31T18:44:00+00:00",
-"count":472,
+"generated_at":"2027-01-01T18:51:23+00:00",
+"count":470,
 "coffees":[
 {
 "id":"bodhileaf:8874497835182",
@@ -2214,7 +2214,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:312086",
@@ -2270,7 +2270,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:58",
@@ -2327,7 +2327,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:269698",
@@ -2387,7 +2387,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:118325",
@@ -2448,7 +2448,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:335177",
@@ -2506,7 +2506,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:345669",
@@ -2569,7 +2569,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:275545",
@@ -2627,7 +2627,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:108772",
@@ -2688,7 +2688,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:92953",
@@ -2747,7 +2747,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:92776",
@@ -2805,7 +2805,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:141456",
@@ -2861,7 +2861,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:259508",
@@ -2917,7 +2917,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:129964",
@@ -2975,7 +2975,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:428",
@@ -3031,7 +3031,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:288072",
@@ -3087,67 +3087,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
-},
-{
-"id":"burman:22138",
-"supplier":"Burman Coffee Traders",
-"supplier_key":"burman",
-"title":"Decaffeinated Mexican BCT Select – Southern Production – MWP",
-"url":"https://burmancoffee.com/product/green-coffee-beans/mexican-decaf-cristal-mwp/",
-"image":"https://burmancoffee.com/wp-content/uploads/2026/10/Decaffeinated-Mexican-BCT-Select-Southern-Production-MWP-200x200.jpg",
-"country":"Mexico",
-"region":"Central America",
-"subregion":"Veracruz, Oaxaca, and Chiapas.",
-"producer":null,
-"varietals":[
-"Bourbon",
-"Typica",
-"Mundo Novo"
-],
-"process":"Washed",
-"decaf":true,
-"score":null,
-"altitude":null,
-"notes":null,
-"description":"This Mexican decaf green coffee starts out as the BCT Southern, a regional lot that gathers washed coffees from smallholder farms across Veracruz, Oaxaca and Chiapas. It grows between 1,000 and 1,800 masl on a traditional base of Bourbon, Typica and Mundo Novo, and the harvest runs from November into March. Most of these growers work 1 to 5 hectares, so what you get is a regional average rather than a single…",
-"variants":[
-{
-"title":"1 lb",
-"price":8.99,
-"grams":453.592,
-"available":false,
-"lb":1.0,
-"price_per_lb":8.99,
-"size_class":"home",
-"variant_id":"22138"
-}
-],
-"updated_at":null,
-"wholesale":false,
-"tags":[
-"Arrived 10/18/2026",
-"All Coffees",
-"All In Stock Items",
-"Central America",
-"Dark",
-"Decaffeinated",
-"Low Acidity",
-"Medium",
-"Mexico",
-"New Arrivals",
-"Not-fruity"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":8.99,
-"min_price":8.99,
-"size_classes":[
-"home"
-],
-"last_in_stock":"2026-12-17"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:145851",
@@ -3203,7 +3143,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:85792",
@@ -3263,7 +3203,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2793",
@@ -3319,7 +3259,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:105032",
@@ -3377,7 +3317,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:119037",
@@ -3436,7 +3376,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:119909",
@@ -3494,7 +3434,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:339278",
@@ -3553,7 +3493,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:249591",
@@ -3611,7 +3551,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:263875",
@@ -3669,7 +3609,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:74475",
@@ -3727,7 +3667,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:241937",
@@ -3783,7 +3723,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:345882",
@@ -3900,7 +3840,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2965",
@@ -3956,7 +3896,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:285237",
@@ -4073,7 +4013,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:164946",
@@ -4131,7 +4071,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:68814",
@@ -4189,7 +4129,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:133015",
@@ -4247,7 +4187,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:63962",
@@ -4305,7 +4245,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:137048",
@@ -4363,7 +4303,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2391",
@@ -4421,7 +4361,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:44783",
@@ -4479,7 +4419,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:33323",
@@ -4537,7 +4477,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:230853",
@@ -4719,7 +4659,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2430",
@@ -4777,7 +4717,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:242",
@@ -4835,7 +4775,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:3049",
@@ -4893,7 +4833,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:126588",
@@ -4954,7 +4894,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2453",
@@ -5015,7 +4955,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2455",
@@ -5076,7 +5016,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:271219",
@@ -5194,7 +5134,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:55879",
@@ -5253,7 +5193,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:343028",
@@ -5312,7 +5252,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:270656",
@@ -5373,7 +5313,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:217095",
@@ -5494,7 +5434,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:291748",
@@ -5555,66 +5495,6 @@
 "home"
 ],
 "last_in_stock":"2026-12-19"
-},
-{
-"id":"burman:239685",
-"supplier":"Burman Coffee Traders",
-"supplier_key":"burman",
-"title":"Mexican Terruño Nayarita Reserve – La Yerba Afrutada – Natural Processed",
-"url":"https://burmancoffee.com/product/green-coffee-beans/mexican-nayarita-la-yerba-afrutada-natural/",
-"image":"https://burmancoffee.com/wp-content/uploads/2024/10/La-Yerba-Afrutada-Nayarita-Selecta-Natural-10-28-200x200.png",
-"country":"Mexico",
-"region":"Central America",
-"subregion":"Nayarita",
-"producer":null,
-"varietals":[
-"Bourbon",
-"Caturra",
-"Mundo Novo"
-],
-"process":"Natural",
-"decaf":false,
-"score":null,
-"altitude":"956 masl",
-"notes":null,
-"description":"Terruno Nayarita provides ultimate traceability into the lots, check out all the details here! Want to know why we think Terruño Nayarita is so cool? Check out our new blog post about them. This is a co-op that holds a special place in our hearts. This coffee is from 100% traceable, directly traded micro-lots. Each bag is uniquely identified with a bar code and a serial number which can be used to see everything…",
-"variants":[
-{
-"title":"1 lb",
-"price":9.79,
-"grams":453.592,
-"available":false,
-"lb":1.0,
-"price_per_lb":9.79,
-"size_class":"home",
-"variant_id":"239685"
-}
-],
-"updated_at":null,
-"wholesale":false,
-"tags":[
-"Arrived 08/28/26",
-"All Coffees",
-"All In Stock Items",
-"Burman Picks",
-"Central America",
-"Fruity",
-"High Acidity",
-"Light",
-"Medium",
-"Mexico",
-"Natural"
-],
-"first_seen":"2026-11-02",
-"enriched":false,
-"currency":"USD",
-"in_stock":false,
-"min_price_per_lb":9.79,
-"min_price":9.79,
-"size_classes":[
-"home"
-],
-"last_in_stock":"2026-12-17"
 },
 {
 "id":"burman:138825",
@@ -5793,7 +5673,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:338390",
@@ -5851,7 +5731,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:76853",
@@ -5967,7 +5847,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:282457",
@@ -6083,7 +5963,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:109833",
@@ -6199,7 +6079,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:338383",
@@ -6256,7 +6136,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:282460",
@@ -6314,7 +6194,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:282465",
@@ -6372,7 +6252,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:282464",
@@ -6430,7 +6310,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:11969",
@@ -6486,7 +6366,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:253732",
@@ -6544,7 +6424,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2563",
@@ -6600,7 +6480,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:253734",
@@ -6658,7 +6538,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:19714",
@@ -6717,7 +6597,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2558",
@@ -6773,7 +6653,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:2561",
@@ -6829,7 +6709,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:121161",
@@ -6885,7 +6765,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:73227",
@@ -6941,7 +6821,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:285371",
@@ -7057,7 +6937,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:278750",
@@ -7115,7 +6995,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:182078",
@@ -7175,7 +7055,7 @@
 "size_classes":[
 "home"
 ],
-"last_in_stock":"2026-12-31"
+"last_in_stock":"2027-01-01"
 },
 {
 "id":"burman:18580",

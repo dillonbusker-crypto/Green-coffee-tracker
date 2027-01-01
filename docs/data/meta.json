@@ -1,6 +1,6 @@
 {
-"generated_at":"2026-12-31T18:44:00+00:00",
-"count":472,
+"generated_at":"2027-01-01T18:51:23+00:00",
+"count":470,
 "in_stock":416,
 "new_today":0,
 "suppliers":{
@@ -71,7 +71,7 @@
 "in_stock":0,
 "with_score":0,
 "error":"FetchBlocked: 403 for https://haceacoffee.com/products.json?limit=250&page=1",
-"seconds":0.2,
+"seconds":0.1,
 "stale":true
 },
 "happymug":{
@@ -97,11 +97,11 @@
 "burman":{
 "name":"Burman Coffee Traders",
 "ships_from":"US",
-"count":87,
+"count":85,
 "in_stock":71,
 "with_score":0,
 "error":null,
-"seconds":39.3,
+"seconds":40.9,
 "scraped":167
 }
 },
